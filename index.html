@@ -1,0 +1,1941 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VSA All Tools Crack | Premium Trading Indicators</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        /* ─── LIGHT THEME VARIABLES ─── */
+        :root {
+            --gold:        #4f46e5;
+            --gold-light:  #6366f1;
+            --gold-dark:   #3730a3;
+            --neon-blue:   #0ea5e9;
+            --neon-purple: #7c3aed;
+            --neon-pink:   #db2777;
+            --dark:        #f8f9fc;
+            --darker:      #eef0f6;
+            --surface:     rgba(255, 255, 255, 0.97);
+            --surface2:    rgba(248, 249, 252, 0.99);
+            --glass:       rgba(255, 255, 255, 0.7);
+            --border:      rgba(79, 70, 229, 0.15);
+            --border-bright: rgba(79, 70, 229, 0.35);
+            --text:        #1a1a2e;
+            --text-dim:    #4a5568;
+            --text-muted:  #8a95a8;
+            --green:       #059669;
+            --red:         #dc2626;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--dark);
+            color: var(--text);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* ─── LIGHT ROTATING BACKGROUND ─── */
+        .bg-animation {
+            position: fixed; inset: 0; z-index: -2; overflow: hidden;
+            background: linear-gradient(135deg, #f8f9fc 0%, #eef1f8 50%, #eff0ff 100%);
+        }
+        .bg-animation::before {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%;
+            width: 200%; height: 200%;
+            background:
+                radial-gradient(circle at 20% 80%, rgba(124,58,237,0.06) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(14,165,233,0.07) 0%, transparent 50%),
+                radial-gradient(circle at 40% 40%, rgba(79,70,229,0.08) 0%, transparent 40%);
+            animation: bgRotate 25s linear infinite;
+        }
+        .bg-animation::after {
+            content: '';
+            position: absolute; inset: 0;
+            background-image:
+                linear-gradient(rgba(0,0,0,0.025) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,0,0,0.025) 1px, transparent 1px);
+            background-size: 40px 40px;
+            animation: gridMove 20s linear infinite;
+        }
+        @keyframes bgRotate { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
+        @keyframes gridMove { 0%{transform:translate(0,0)} 100%{transform:translate(40px,40px)} }
+
+        /* ─── PARTICLES (light theme — gold/amber) ─── */
+        #particles { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+        .pt {
+            position: absolute;
+            background: var(--gold);
+            border-radius: 50%;
+            opacity: 0;
+            animation: ptFloat linear infinite;
+            box-shadow: 0 0 6px rgba(79,70,229,0.4);
+        }
+        @keyframes ptFloat {
+            0%   { opacity:0; transform:translateY(100vh) scale(0); }
+            10%  { opacity:1; }
+            90%  { opacity:0.8; }
+            100% { opacity:0; transform:translateY(-10vh) scale(1.5); }
+        }
+
+        /* ─── TICKER ─── */
+        .ticker-wrap {
+            background: linear-gradient(90deg, #fff, rgba(248,249,252,0.98), #fff);
+            border-bottom: 1px solid rgba(79,70,229,0.2);
+            padding: 11px 0; overflow: hidden; position: relative; z-index: 10;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        .ticker-wrap::before, .ticker-wrap::after {
+            content: ''; position: absolute; top:0; bottom:0; width: 80px; z-index: 2;
+        }
+        .ticker-wrap::before { left:0; background:linear-gradient(90deg, #fff, transparent); }
+        .ticker-wrap::after  { right:0; background:linear-gradient(-90deg, #fff, transparent); }
+        .ticker-track { display:inline-flex; white-space:nowrap; animation:tickM 32s linear infinite; }
+        @keyframes tickM { to { transform:translateX(-50%); } }
+        .ti {
+            display:inline-flex; align-items:center; gap:8px;
+            padding:0 50px;
+            font-family:'Poppins',sans-serif;
+            font-size:0.7rem; letter-spacing:2.5px; text-transform:uppercase; color:#6b7280;
+        }
+        .ti span { color:var(--gold); font-weight:600; }
+        .td { width:4px; height:4px; background:var(--gold); border-radius:50%; opacity:0.6; }
+
+        /* ─── NAVBAR ─── */
+        .navbar {
+            position: sticky; top: 0; z-index: 100;
+            padding: 0 40px; height: 68px;
+            display: flex; align-items: center; justify-content: space-between;
+            background: rgba(255,255,255,0.95); backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(79,70,229,0.15);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+        }
+        .nav-brand {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.25rem; font-weight: 900; letter-spacing: 4px;
+            background: linear-gradient(135deg, #1a1a2e, var(--gold-dark), var(--neon-blue));
+            background-size: 200% auto;
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            animation: shine 3s linear infinite;
+        }
+        @keyframes shine { to { background-position: 200% center; } }
+        .nav-status {
+            display:flex; align-items:center; gap:8px;
+            background:rgba(5,150,105,0.08); border:1px solid rgba(5,150,105,0.25);
+            border-radius:50px; padding:7px 18px;
+            font-family:'Poppins',sans-serif;
+            font-size:0.7rem; font-weight:600; letter-spacing:2px; color:var(--green); text-transform:uppercase;
+        }
+        .nav-status::before {
+            content:''; width:6px; height:6px;
+            background:var(--green); border-radius:50%;
+            box-shadow:0 0 10px var(--green);
+            animation:bl 1.8s ease-in-out infinite;
+        }
+        @keyframes bl { 0%,100%{opacity:1} 50%{opacity:0.35} }
+
+        /* ─── HERO ─── */
+        .hero {
+            min-height: 91vh; display:flex; flex-direction:column;
+            align-items:center; justify-content:center;
+            text-align:center; padding:80px 20px 100px; position:relative;
+        }
+        .hero::before {
+            content:'';
+            position:absolute; top:0; left:50%; transform:translateX(-50%);
+            width:700px; height:700px;
+            background:radial-gradient(circle, rgba(79,70,229,0.07) 0%, transparent 70%);
+            pointer-events:none;
+        }
+        .hero-badge {
+            display:inline-flex; align-items:center; gap:10px;
+            border:1px solid rgba(79,70,229,0.35); border-radius:50px;
+            padding:9px 24px;
+            font-size:0.7rem; letter-spacing:3px; text-transform:uppercase; color:var(--gold-dark);
+            background:rgba(79,70,229,0.07);
+            margin-bottom:42px;
+            animation:fsd 0.8s ease both;
+            box-shadow: 0 4px 16px rgba(79,70,229,0.12);
+        }
+        .hero-badge-dot {
+            width:6px; height:6px; background:var(--gold); border-radius:50%;
+            box-shadow:0 0 8px rgba(79,70,229,0.6);
+            animation: dotPulse 1.5s ease-in-out infinite;
+        }
+        @keyframes dotPulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.5)} }
+        @keyframes fsd { from{opacity:0;transform:translateY(-20px)} to{opacity:1;transform:translateY(0)} }
+        @keyframes fsu { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+
+        .hero-title {
+            font-family: 'Orbitron', sans-serif;
+            font-size: clamp(2.5rem, 9vw, 7rem);
+            font-weight: 900;
+            line-height: 0.95; letter-spacing: 8px; text-transform: uppercase;
+            background: linear-gradient(135deg, var(--gold-dark) 0%, var(--gold) 40%, var(--neon-blue) 60%, var(--gold) 80%, var(--gold-dark) 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            animation: shine 3s linear infinite, fsu 0.9s 0.15s ease both;
+        }
+        .hero-title-sub {
+            display: block;
+            font-family: 'Poppins', sans-serif;
+            font-size: clamp(0.9rem, 2.5vw, 1.8rem);
+            font-weight: 300; letter-spacing: 14px;
+            background: linear-gradient(90deg, var(--neon-blue), var(--gold-dark), var(--neon-blue));
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            margin-top: 14px;
+            animation: glowPulse 2s ease-in-out infinite;
+        }
+        @keyframes glowPulse { 0%,100%{opacity:0.85} 50%{opacity:1; filter:drop-shadow(0 0 30px rgba(79,70,229,0.7));} }
+
+        /* Index 1 header line */
+        .hero-line {
+            width: 350px; height: 2px;
+            background: linear-gradient(90deg, transparent, var(--gold), var(--neon-blue), var(--gold), transparent);
+            margin: 36px auto;
+            position: relative;
+            animation: lineGlow 3s ease-in-out infinite;
+        }
+        @keyframes lineGlow { 0%,100%{opacity:0.5;box-shadow:0 0 12px var(--gold)} 50%{opacity:1;box-shadow:0 0 30px var(--gold), 0 0 50px var(--neon-blue)} }
+        .hero-line::before, .hero-line::after {
+            content: '◆';
+            position: absolute; top:50%; transform:translateY(-50%);
+            color: var(--gold); font-size: 14px;
+            animation: diamondPulse 2s ease-in-out infinite;
+        }
+        .hero-line::before { left:15%; }
+        .hero-line::after  { right:15%; }
+        @keyframes diamondPulse { 0%,100%{transform:translateY(-50%) scale(1);opacity:0.5} 50%{transform:translateY(-50%) scale(1.4);opacity:1;text-shadow:0 0 20px var(--gold)} }
+
+        .hero-sub {
+            max-width: 520px; color: #4a5568;
+            font-size: 0.97rem; margin: 0 auto 50px; line-height: 1.85;
+            animation: fsu 0.9s 0.3s ease both;
+        }
+        .hero-ctas { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; animation:fsu 0.9s 0.45s ease both; }
+
+        /* Light theme button style */
+        .btn-gold {
+            display:inline-flex; align-items:center; gap:10px;
+            background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold-dark));
+            color:#fff; font-family:'Poppins',sans-serif;
+            font-weight:800; font-size:0.78rem; letter-spacing:3px; text-transform:uppercase;
+            padding:16px 36px; border-radius:8px; border:none; cursor:pointer;
+            text-decoration:none; transition:all 0.4s;
+            box-shadow:0 8px 32px rgba(79,70,229,0.3), inset 0 1px 0 rgba(255,255,255,0.2);
+            position:relative; overflow:hidden;
+        }
+        .btn-gold::before {
+            content:''; position:absolute; top:0; left:-100%; width:100%; height:100%;
+            background:linear-gradient(90deg,transparent,rgba(255,255,255,0.35),transparent);
+            transition:left 0.5s;
+        }
+        .btn-gold:hover::before { left:100%; }
+        .btn-gold:hover { transform:translateY(-3px) scale(1.03); box-shadow:0 14px 44px rgba(79,70,229,0.45); }
+
+        .btn-outline {
+            display:inline-flex; align-items:center; gap:10px;
+            background:transparent; color:#1a1a2e;
+            font-family:'Poppins',sans-serif; font-weight:600;
+            font-size:0.78rem; letter-spacing:3px; text-transform:uppercase;
+            padding:16px 36px; border-radius:8px;
+            border:1px solid rgba(79,70,229,0.4); cursor:pointer;
+            text-decoration:none; transition:all 0.3s;
+        }
+        .btn-outline:hover {
+            background:rgba(79,70,229,0.07); border-color:var(--gold);
+            color:var(--gold-dark); transform:translateY(-3px);
+            box-shadow: 0 0 20px rgba(79,70,229,0.15);
+        }
+
+        /* ─── HERO STATS ─── */
+        .hero-stats {
+            display:flex; gap:1px;
+            margin-top:70px;
+            background:rgba(79,70,229,0.12); border:1px solid rgba(79,70,229,0.2); border-radius:20px; overflow:hidden;
+            animation:fsu 0.9s 0.6s ease both;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+        }
+        .hs { flex:1; padding:26px 36px; background:rgba(255,255,255,0.92); text-align:center; transition:background 0.3s; }
+        .hs:hover { background:rgba(255,255,255,1); }
+        .hs-num {
+            font-family:'Orbitron',sans-serif; font-size:2.6rem; font-weight:700; letter-spacing:2px;
+            color:var(--gold-dark); line-height:1;
+        }
+        .hs-lbl { font-size:0.65rem; letter-spacing:3px; text-transform:uppercase; color:#8a95a8; margin-top:6px; font-weight:500; }
+
+        /* ─── DIVIDER ─── */
+        .divider {
+            height:2px; max-width:800px; margin:80px auto;
+            background:linear-gradient(90deg,transparent,var(--gold),var(--neon-blue),var(--gold),transparent);
+            position:relative; opacity:0.4;
+        }
+
+        /* ─── SECTION LABELS ─── */
+        .sec-lbl {
+            font-size:0.68rem; letter-spacing:4px; text-transform:uppercase;
+            color:var(--neon-blue); font-weight:600; margin-bottom:12px;
+            display:flex; align-items:center; gap:10px;
+        }
+        .sec-lbl::before { content:''; width:28px; height:1px; background:var(--neon-blue); opacity:0.6; }
+        .sec-h {
+            font-family:'Orbitron',sans-serif; font-weight:700;
+            font-size:clamp(1.8rem,4.5vw,3rem); letter-spacing:4px;
+            background:linear-gradient(135deg, #1a1a2e 0%, var(--gold-dark) 50%, var(--neon-blue) 100%);
+            background-size:200% auto;
+            -webkit-background-clip:text; -webkit-text-fill-color:transparent; line-height:1.1;
+            animation: shine 3s linear infinite;
+        }
+
+        /* ─── PRODUCTS SECTION ─── */
+        .products-section { max-width:1280px; margin:0 auto; padding:0 30px 100px; }
+        .products-top {
+            display:flex; align-items:flex-end; justify-content:space-between;
+            margin-bottom:50px; gap:20px; flex-wrap:wrap;
+        }
+        .prod-badge {
+            font-family:'JetBrains Mono',monospace;
+            font-size:0.72rem; letter-spacing:2px; color:#6b7280;
+            background:rgba(255,255,255,0.9); border:1px solid rgba(79,70,229,0.2);
+            border-radius:50px; padding:8px 18px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+        .prod-badge span { color:var(--gold-dark); font-weight:700; }
+
+        .products-grid {
+            display:grid;
+            grid-template-columns:repeat(auto-fill,minmax(360px,1fr));
+            gap:28px; perspective:2000px;
+        }
+
+        /* ─── PRODUCT CARD (light theme) ─── */
+        .product-card {
+            background: linear-gradient(145deg, rgba(255,255,255,0.98), rgba(248,249,252,0.99));
+            border:1px solid rgba(79,70,229,0.12);
+            border-radius:24px; overflow:hidden; cursor:pointer;
+            transition:all 0.5s cubic-bezier(0.175,0.885,0.32,1.275);
+            position:relative;
+            box-shadow:0 4px 20px rgba(0,0,0,0.08), inset 0 1px 0 rgba(255,255,255,0.8);
+        }
+        .product-card::before {
+            content:''; position:absolute; inset:0; border-radius:24px;
+            padding:1px;
+            background:linear-gradient(135deg, transparent, rgba(79,70,229,0.3), transparent);
+            -webkit-mask:linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            mask:linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite:xor; mask-composite:exclude;
+            opacity:0; transition:opacity 0.4s;
+        }
+        .product-card::after {
+            content:''; position:absolute; top:0; left:0; right:0; height:2px;
+            background:linear-gradient(90deg,transparent,var(--gold),transparent);
+            opacity:0; transition:opacity 0.3s;
+        }
+        .product-card:hover {
+            transform:translateY(-14px) scale(1.02);
+            border-color:rgba(79,70,229,0.25);
+            box-shadow:0 24px 60px rgba(0,0,0,0.14), 0 0 40px rgba(79,70,229,0.08);
+        }
+        .product-card:hover::before, .product-card:hover::after { opacity:1; }
+
+        .card-img-wrap { overflow:hidden; position:relative; }
+        .card-img { width:100%; height:220px; object-fit:cover; display:block; transition:transform 0.8s cubic-bezier(0.175,0.885,0.32,1.275); }
+        .product-card:hover .card-img { transform:scale(1.1) rotate(0.5deg); }
+        .card-img-grad { position:absolute; inset:0; background:linear-gradient(to bottom, transparent 40%, rgba(255,255,255,0.6) 100%); }
+        .card-price {
+            position:absolute; top:18px; right:-8px;
+            background:linear-gradient(135deg,var(--gold-light),var(--gold),var(--gold-dark));
+            color:#fff; font-weight:800; font-size:1.1rem;
+            padding:10px 28px; border-radius:50px 0 0 50px;
+            box-shadow:0 6px 20px rgba(79,70,229,0.4);
+            transition:all 0.3s;
+        }
+        .product-card:hover .card-price { transform:translateX(-5px) scale(1.05); }
+        .card-price.prem {
+            background:linear-gradient(135deg,var(--neon-purple),var(--neon-pink));
+            color:#fff; box-shadow:0 6px 20px rgba(124,58,237,0.4);
+        }
+        .card-body { padding:24px 28px 28px; }
+        .card-tag {
+            display:inline-block; font-size:0.62rem; letter-spacing:2.5px; text-transform:uppercase;
+            color:var(--neon-blue); background:rgba(14,165,233,0.08);
+            border:1px solid rgba(14,165,233,0.25); border-radius:4px;
+            padding:3px 10px; margin-bottom:10px;
+        }
+        .card-title {
+            font-family:'Orbitron',sans-serif; font-size:1.1rem; font-weight:700;
+            letter-spacing:2px; color:#1a1a2e; margin-bottom:8px; line-height:1.2;
+            transition:color 0.3s;
+        }
+        .product-card:hover .card-title { color:var(--gold-dark); }
+        .card-desc { color:#4a5568; font-size:0.86rem; line-height:1.7; margin-bottom:16px; }
+        .card-feats { list-style:none; display:flex; flex-direction:column; gap:7px; margin-bottom:20px; }
+        .card-feats li {
+            display:flex; align-items:center; gap:10px;
+            font-size:0.8rem; color:#4a5568; transition:all 0.3s;
+        }
+        .card-feats li::before {
+            content:'▹'; color:var(--gold-dark); font-size:1.1rem; transition:all 0.3s;
+        }
+        .product-card:hover .card-feats li::before { color:var(--neon-blue); }
+        .card-cta {
+            width:100%; padding:14px;
+            background:linear-gradient(135deg,rgba(79,70,229,0.08),rgba(79,70,229,0.03));
+            border:1px solid rgba(79,70,229,0.25); border-radius:12px;
+            color:var(--gold-dark); font-family:'Poppins',sans-serif;
+            font-weight:600; font-size:0.75rem; letter-spacing:3px; text-transform:uppercase;
+            cursor:pointer; transition:all 0.3s; position:relative; overflow:hidden;
+        }
+        .card-cta::before {
+            content:''; position:absolute; top:0; left:-100%; width:100%; height:100%;
+            background:linear-gradient(90deg,transparent,rgba(79,70,229,0.12),transparent);
+            transition:left 0.5s;
+        }
+        .product-card:hover .card-cta::before { left:100%; }
+        .product-card:hover .card-cta { border-color:rgba(79,70,229,0.45); background:rgba(79,70,229,0.1); }
+
+        /* ─── TRUST STRIP ─── */
+        .trust-strip {
+            max-width:1080px; margin:0 auto 80px; padding:0 30px;
+            display:grid; grid-template-columns:repeat(4,1fr);
+            gap:1px; background:rgba(79,70,229,0.12);
+            border:1px solid rgba(79,70,229,0.15); border-radius:20px; overflow:hidden;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+        }
+        .trust-item {
+            background:rgba(255,255,255,0.95); padding:32px 22px;
+            display:flex; align-items:center; gap:14px;
+            transition:background 0.3s;
+        }
+        .trust-item:hover { background:rgba(255,255,255,1); }
+        .ti-icon {
+            width:46px; height:46px; border-radius:12px; flex-shrink:0;
+            background:linear-gradient(135deg,rgba(79,70,229,0.12),rgba(79,70,229,0.04));
+            border:1px solid rgba(79,70,229,0.2);
+            display:flex; align-items:center; justify-content:center; font-size:1.2rem;
+        }
+        .ti-text strong { display:block; font-size:0.88rem; font-weight:700; color:#1a1a2e; margin-bottom:3px; }
+        .ti-text span { font-size:0.73rem; color:#8a95a8; }
+
+        /* ─── HOW IT WORKS ─── */
+        .how-section { max-width:1080px; margin:0 auto 100px; padding:0 30px; }
+        .how-header { margin-bottom:55px; }
+        .how-grid {
+            display:grid; grid-template-columns:repeat(3,1fr);
+            gap:2px; background:rgba(79,70,229,0.1);
+            border:1px solid rgba(79,70,229,0.15); border-radius:24px; overflow:hidden;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+        }
+        .how-step {
+            background:rgba(255,255,255,0.95); padding:50px 36px;
+            position:relative; transition:background 0.3s;
+        }
+        .how-step:hover { background:rgba(255,255,255,1); }
+        .how-num {
+            font-family:'Orbitron',sans-serif; font-size:4.5rem; font-weight:900; line-height:1;
+            color:rgba(79,70,229,0.15); letter-spacing:2px; margin-bottom:24px; transition:color 0.3s;
+        }
+        .how-step:hover .how-num { color:rgba(79,70,229,0.25); }
+        .how-t { font-size:0.92rem; font-weight:700; color:#1a1a2e; letter-spacing:2px; margin-bottom:10px; text-transform:uppercase; font-family:'Poppins',sans-serif; }
+        .how-d { color:#6b7280; font-size:0.85rem; line-height:1.8; }
+        .how-step::after {
+            content:''; position:absolute; bottom:0; left:0; right:0; height:2px;
+            background:linear-gradient(90deg,transparent,var(--gold),transparent);
+            transform:scaleX(0); transition:transform 0.4s;
+        }
+        .how-step:hover::after { transform:scaleX(1); }
+
+        /* ─── TESTIMONIALS ─── */
+        .testi-section { max-width:1200px; margin:0 auto 100px; padding:0 30px; }
+        .testi-header { margin-bottom:50px; }
+        .testi-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+        .testi-card {
+            background:linear-gradient(145deg,rgba(255,255,255,0.97),rgba(248,249,252,0.99));
+            border:1px solid rgba(79,70,229,0.1);
+            border-radius:20px; padding:32px; transition:all 0.4s; position:relative;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+        }
+        .testi-card:hover {
+            border-color:rgba(79,70,229,0.22); transform:translateY(-8px);
+            box-shadow:0 18px 50px rgba(0,0,0,0.12), 0 0 30px rgba(79,70,229,0.06);
+        }
+        .testi-qm { font-family:Georgia,serif; font-size:4rem; line-height:0.8; color:rgba(79,70,229,0.15); margin-bottom:16px; display:block; }
+        .testi-stars { display:flex; gap:4px; margin-bottom:14px; }
+        .testi-stars span { color:var(--gold); font-size:0.9rem; }
+        .testi-text { color:#4a5568; font-size:0.88rem; line-height:1.85; font-style:italic; margin-bottom:22px; }
+        .testi-auth { display:flex; align-items:center; gap:12px; padding-top:18px; border-top:1px solid rgba(0,0,0,0.07); }
+        .testi-av {
+            width:40px; height:40px; border-radius:50%;
+            background:linear-gradient(135deg,var(--gold-dark),var(--gold));
+            display:flex; align-items:center; justify-content:center;
+            font-family:'Orbitron',sans-serif; font-size:0.9rem; font-weight:700; color:#fff; flex-shrink:0;
+            box-shadow:0 4px 12px rgba(79,70,229,0.3);
+        }
+        .testi-name { font-weight:700; font-size:0.86rem; color:#1a1a2e; }
+        .testi-loc { font-size:0.72rem; color:#8a95a8; margin-top:2px; }
+        .testi-ver {
+            margin-left:auto; font-size:0.62rem; letter-spacing:1.5px; text-transform:uppercase;
+            color:var(--green); background:rgba(5,150,105,0.07);
+            border:1px solid rgba(5,150,105,0.2); padding:4px 10px; border-radius:20px;
+        }
+
+        /* ─── PAYMENT INFO SECTION ─── */
+        .payment-info-section {
+            max-width:1080px; margin:0 auto 100px; padding:0 30px;
+        }
+        .payment-info-inner { }
+        .pi-header { margin-bottom:48px; }
+        .pi-sub { color:#6b7280; font-size:0.9rem; margin-top:10px; }
+        .pi-cards { display:grid; grid-template-columns:repeat(2,1fr); gap:24px; max-width:720px; margin:0 auto; }
+        .pi-card {
+            border-radius:24px; padding:36px 28px;
+            display:flex; flex-direction:column; gap:10px;
+            position:relative; overflow:hidden;
+            transition:all 0.4s cubic-bezier(0.175,0.885,0.32,1.275);
+            box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+        }
+        .pi-card:hover { transform:translateY(-10px); box-shadow:0 20px 50px rgba(0,0,0,0.14); }
+        .pi-card::before {
+            content:''; position:absolute; top:0; left:0; right:0; height:3px;
+        }
+        .jazz-card {
+            background:linear-gradient(145deg,#fff9f8,#fff4f2);
+            border:1px solid rgba(255,60,0,0.15);
+        }
+        .jazz-card::before { background:linear-gradient(90deg,#ff3300,#ff6600,#ff3300); }
+        .easy-card {
+            background:linear-gradient(145deg,#f8fff9,#f2fff4);
+            border:1px solid rgba(0,160,70,0.15);
+        }
+        .easy-card::before { background:linear-gradient(90deg,#00a046,#00cc55,#00a046); }
+        .wa-info-card, .wa-card {
+            background:linear-gradient(145deg,#f8fff9,#f0fff3);
+            border:1px solid rgba(37,211,102,0.2);
+        }
+        .wa-info-card::before, .wa-card::before { background:linear-gradient(90deg,#25d366,#128c7e,#25d366); }
+        .pi-card-top { display:flex; align-items:center; justify-content:space-between; margin-bottom:8px; }
+        .pi-logo { font-size:2.2rem; }
+        .pi-logo-img { width:70px; height:auto; object-fit:contain; }
+        .pi-badge {
+            font-size:0.65rem; letter-spacing:2.5px; text-transform:uppercase; font-weight:700;
+            padding:5px 14px; border-radius:30px;
+        }
+        .jazz-card .pi-badge { background:rgba(255,60,0,0.1); color:#cc2200; border:1px solid rgba(255,60,0,0.2); }
+        .easy-card .pi-badge { background:rgba(0,160,70,0.1); color:#007a35; border:1px solid rgba(0,160,70,0.2); }
+        .wa-info-card .pi-badge, .wa-card .pi-badge { background:rgba(37,211,102,0.1); color:#128c7e; border:1px solid rgba(37,211,102,0.2); }
+        .pi-number {
+            font-family:'JetBrains Mono',monospace; font-size:1.45rem; font-weight:700;
+            color:#1a1a2e; letter-spacing:2px;
+        }
+        .pi-name { font-size:0.82rem; color:#6b7280; font-weight:500; }
+        .pi-copy-btn {
+            margin-top:10px; padding:11px 20px;
+            border-radius:10px; border:none; cursor:pointer;
+            font-family:'Poppins',sans-serif; font-size:0.72rem; font-weight:700;
+            letter-spacing:2px; text-transform:uppercase; transition:all 0.3s;
+        }
+        .jazz-card .pi-copy-btn { background:rgba(255,60,0,0.09); color:#cc2200; border:1px solid rgba(255,60,0,0.2); }
+        .jazz-card .pi-copy-btn:hover { background:rgba(255,60,0,0.18); }
+        .easy-card .pi-copy-btn { background:rgba(0,160,70,0.09); color:#007a35; border:1px solid rgba(0,160,70,0.2); }
+        .easy-card .pi-copy-btn:hover { background:rgba(0,160,70,0.18); }
+        .wa-info-card .pi-copy-btn, .wa-card .pi-copy-btn { background:rgba(37,211,102,0.09); color:#128c7e; border:1px solid rgba(37,211,102,0.2); }
+        .wa-info-card .pi-copy-btn:hover, .wa-card .pi-copy-btn:hover { background:rgba(37,211,102,0.18); }
+
+        @media (max-width:900px) {
+            .pi-cards { grid-template-columns:1fr; gap:16px; }
+            .payment-info-section { padding:0 20px; margin-bottom:60px; }
+        }
+        @media (max-width:640px) {
+            .pi-cards { grid-template-columns:1fr; }
+            .pay-methods-grid { grid-template-columns:1fr; }
+        }
+
+        /* ─── FOOTER ─── */
+        .site-footer { border-top:1px solid rgba(79,70,229,0.15); background:rgba(248,249,252,0.98); }
+        .footer-inner {
+            max-width:1200px; margin:0 auto;
+            padding:60px 30px 40px;
+            display:grid; grid-template-columns:1.2fr 1fr; gap:60px; align-items:start;
+        }
+        .ft-brand {
+            font-family:'Orbitron',sans-serif; font-size:1.6rem; font-weight:900; letter-spacing:5px;
+            background:linear-gradient(135deg,var(--gold-dark),var(--gold),var(--neon-blue));
+            background-size:200% auto;
+            -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+            animation:shine 3s linear infinite;
+            margin-bottom:12px;
+        }
+        .ft-desc { color:#6b7280; font-size:0.84rem; max-width:300px; line-height:1.75; margin-bottom:24px; }
+        .ft-wa {
+            display:inline-flex; align-items:center; gap:10px;
+            background:linear-gradient(135deg,#25d366,#128c7e);
+            color:#fff; font-size:0.78rem; font-weight:700; letter-spacing:2px; text-transform:uppercase;
+            padding:12px 26px; border-radius:10px; text-decoration:none; transition:all 0.3s;
+            box-shadow:0 6px 20px rgba(37,211,102,0.3);
+        }
+        .ft-wa:hover { transform:translateY(-2px) scale(1.03); box-shadow:0 10px 28px rgba(37,211,102,0.4); }
+        .ft-links-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; }
+        .ft-col h4 {
+            font-family:'Poppins',sans-serif;
+            font-size:0.66rem; letter-spacing:3px; text-transform:uppercase;
+            color:#8a95a8; margin-bottom:18px; padding-bottom:10px;
+            border-bottom:1px solid rgba(79,70,229,0.15);
+        }
+        .ft-col ul { list-style:none; display:flex; flex-direction:column; gap:10px; }
+        .ft-col ul li a { color:#4a5568; text-decoration:none; font-size:0.86rem; transition:color 0.3s; }
+        .ft-col ul li a:hover { color:var(--gold-dark); }
+        .footer-bottom {
+            border-top:1px solid rgba(79,70,229,0.12);
+            padding:18px 30px; max-width:1200px; margin:0 auto;
+            display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap;
+        }
+        .ft-copy { color:#8a95a8; font-size:0.72rem; letter-spacing:1.5px; }
+        .ft-copy span { color:var(--gold-dark); font-weight:600; }
+        .ft-sys {
+            font-family:'JetBrains Mono',monospace; font-size:0.68rem; color:#8a95a8;
+            display:flex; align-items:center; gap:7px;
+        }
+        .ft-sys::before { content:''; width:5px; height:5px; background:var(--green); border-radius:50%; }
+
+        /* ─── WA FLOAT (index 1 style) ─── */
+        .wa-float {
+            position:fixed; bottom:28px; right:28px;
+            width:58px; height:58px;
+            background:linear-gradient(135deg,#25d366,#128c7e);
+            border-radius:50%; display:flex; align-items:center; justify-content:center;
+            font-size:1.5rem; text-decoration:none; z-index:500;
+            box-shadow:0 8px 32px rgba(37,211,102,0.5); transition:all 0.3s;
+        }
+        .wa-float:hover { transform:scale(1.15); box-shadow:0 14px 44px rgba(37,211,102,0.6); }
+        .wa-ring {
+            position:absolute; inset:-7px; border-radius:50%;
+            border:2px solid rgba(37,211,102,0.35);
+            animation:ring 2.2s ease-in-out infinite;
+        }
+        .wa-ring2 {
+            position:absolute; inset:-14px; border-radius:50%;
+            border:1px solid rgba(37,211,102,0.15);
+            animation:ring 2.2s 0.7s ease-in-out infinite;
+        }
+        @keyframes ring { 0%{transform:scale(1);opacity:0.6} 100%{transform:scale(1.4);opacity:0} }
+
+        /* ─── MODAL ─── */
+        .modal-overlay {
+            position:fixed; inset:0;
+            background:rgba(0,0,0,0.6); backdrop-filter:blur(20px);
+            display:none; justify-content:center; align-items:center;
+            z-index:3000; padding:20px; overflow-y:auto;
+        }
+        .modal-overlay.active { display:flex; }
+        .tool-modal {
+            background:linear-gradient(145deg,rgba(255,255,255,0.99),rgba(248,249,252,0.99));
+            border:1px solid rgba(79,70,229,0.2);
+            border-radius:30px; max-width:620px; width:100%; overflow:hidden;
+            animation:mpop 0.5s cubic-bezier(0.175,0.885,0.32,1.275);
+            box-shadow:0 30px 80px rgba(0,0,0,0.2), 0 0 60px rgba(79,70,229,0.06);
+            position:relative;
+        }
+        .tool-modal::before {
+            content:''; position:absolute; top:0; left:0; right:0; height:2px;
+            background:linear-gradient(90deg,transparent,var(--gold),var(--neon-blue),var(--gold),transparent);
+        }
+        @keyframes mpop { from{opacity:0;transform:scale(0.85) translateY(30px)} to{opacity:1;transform:scale(1) translateY(0)} }
+        .modal-hero { position:relative; height:280px; overflow:hidden; }
+        .modal-hero img { width:100%; height:100%; object-fit:cover; animation:kb 12s ease-in-out infinite alternate; }
+        @keyframes kb { from{transform:scale(1)} to{transform:scale(1.1)} }
+        .modal-hero-ov { position:absolute; inset:0; background:linear-gradient(to bottom,transparent 0%,rgba(248,249,252,0.95) 100%); }
+        .modal-close {
+            position:absolute; top:18px; left:18px;
+            width:46px; height:46px; border-radius:50%;
+            background:rgba(255,255,255,0.85); border:1px solid rgba(0,0,0,0.1);
+            color:#1a1a2e; font-size:1.1rem; cursor:pointer;
+            display:flex; align-items:center; justify-content:center;
+            transition:all 0.3s; backdrop-filter:blur(10px);
+        }
+        .modal-close:hover { background:rgba(220,38,38,0.9); border-color:transparent; color:#fff; transform:rotate(90deg) scale(1.1); }
+        .modal-price-b {
+            position:absolute; top:18px; right:18px;
+            background:linear-gradient(135deg,var(--gold-light),var(--gold),var(--gold-dark));
+            color:#fff; font-family:'Orbitron',sans-serif;
+            font-size:1.5rem; font-weight:700; letter-spacing:2px;
+            padding:10px 26px; border-radius:50px;
+            box-shadow:0 6px 24px rgba(79,70,229,0.4);
+            animation:priceFloat 3s ease-in-out infinite;
+        }
+        @keyframes priceFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-4px)} }
+        .modal-body { padding:38px 46px 46px; }
+        .modal-title { font-family:'Orbitron',sans-serif; font-size:1.7rem; font-weight:700; letter-spacing:3px; color:#1a1a2e; margin-bottom:10px; }
+        .modal-desc { color:#4a5568; font-size:0.9rem; line-height:1.85; margin-bottom:24px; }
+        .modal-features { list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:28px; }
+        .modal-features li { display:flex; align-items:center; gap:10px; font-size:0.84rem; color:#4a5568; transition:all 0.3s; }
+        .modal-features li:hover { color:#1a1a2e; padding-left:5px; }
+        .modal-features li::before {
+            content:'✓'; width:22px; height:22px;
+            background:rgba(79,70,229,0.1); border:1px solid rgba(79,70,229,0.3);
+            border-radius:50%; display:flex; align-items:center; justify-content:center;
+            color:var(--gold-dark); font-size:0.65rem; font-weight:800; flex-shrink:0;
+        }
+        /* Payment methods grid */
+        .pay-methods-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:18px; }
+        .pay-method-card {
+            border-radius:14px; padding:16px 18px;
+            display:flex; align-items:center; gap:13px;
+            border:1.5px solid; transition:all 0.3s;
+        }
+        .pay-method-card.jazz {
+            background:linear-gradient(135deg,rgba(255,40,0,0.06),rgba(255,100,0,0.04));
+            border-color:rgba(255,60,0,0.2);
+        }
+        .pay-method-card.jazz:hover { border-color:rgba(255,60,0,0.45); transform:translateY(-2px); box-shadow:0 6px 20px rgba(255,60,0,0.1); }
+        .pay-method-card.easy {
+            background:linear-gradient(135deg,rgba(0,180,80,0.06),rgba(0,150,60,0.04));
+            border-color:rgba(0,160,70,0.2);
+        }
+        .pay-method-card.easy:hover { border-color:rgba(0,160,70,0.45); transform:translateY(-2px); box-shadow:0 6px 20px rgba(0,160,70,0.1); }
+        .pay-method-icon { font-size:1.8rem; flex-shrink:0; }
+        .pay-method-info { display:flex; flex-direction:column; gap:2px; }
+        .pay-method-info strong { font-size:0.88rem; font-weight:700; color:#1a1a2e; }
+        .pay-num { font-family:'JetBrains Mono',monospace; font-size:0.88rem; font-weight:700; color:var(--gold-dark); letter-spacing:1px; }
+        .pay-holder { font-size:0.72rem; color:#8a95a8; letter-spacing:0.5px; }
+        .pay-steps { display:flex; flex-direction:column; gap:9px; }
+        .pay-step { display:flex; align-items:center; gap:12px; font-size:0.83rem; color:#4a5568; }
+        .ps-num {
+            width:24px; height:24px; border-radius:50%; flex-shrink:0;
+            background:linear-gradient(135deg,var(--gold-light),var(--gold-dark));
+            color:#fff; font-weight:800; font-size:0.72rem;
+            display:flex; align-items:center; justify-content:center;
+        }
+
+        /* Payment block */
+        .pay-block {
+            background:rgba(248,249,252,0.8); border:1px solid rgba(79,70,229,0.15); border-left:3px solid var(--gold);
+            border-radius:12px; padding:22px 24px; margin-bottom:22px;
+        }
+        .pay-block-t { font-size:0.68rem; letter-spacing:3px; text-transform:uppercase; color:var(--gold-dark); font-weight:700; margin-bottom:12px; }
+        .pay-block p { color:#6b7280; font-size:0.86rem; line-height:2.1; }
+        .pay-block p strong { color:#1a1a2e; font-weight:600; }
+        /* Password box */
+        .pw-box { background:rgba(79,70,229,0.04); border:1px solid rgba(79,70,229,0.18); border-radius:16px; padding:26px; margin-bottom:20px; }
+        .pw-lbl { font-size:0.64rem; letter-spacing:3px; text-transform:uppercase; color:#8a95a8; margin-bottom:14px; display:block; text-align:center; }
+        .pw-input {
+            width:100%; padding:18px 20px;
+            background:rgba(255,255,255,0.9); border:2px solid rgba(79,70,229,0.25); border-radius:12px;
+            color:#1a1a2e; font-family:'JetBrains Mono',monospace; font-size:1.5rem;
+            text-align:center; letter-spacing:12px; transition:all 0.4s; margin-bottom:14px;
+        }
+        .pw-input:focus { outline:none; border-color:var(--gold); box-shadow:0 0 20px rgba(79,70,229,0.15); }
+        .pw-input:disabled { background:rgba(5,150,105,0.07); border-color:var(--green); color:var(--green); }
+        .unlock-btn {
+            width:100%; padding:18px;
+            background:linear-gradient(135deg,var(--gold-light),var(--gold),var(--gold-dark));
+            color:#fff; border:none; border-radius:12px;
+            font-family:'Poppins',sans-serif; font-weight:800;
+            font-size:0.78rem; letter-spacing:4px; text-transform:uppercase;
+            cursor:pointer; transition:all 0.4s; position:relative; overflow:hidden;
+            box-shadow:0 6px 22px rgba(79,70,229,0.35);
+        }
+        .unlock-btn::before {
+            content:''; position:absolute; top:0; left:-100%; width:100%; height:100%;
+            background:linear-gradient(90deg,transparent,rgba(255,255,255,0.3),transparent);
+            transition:left 0.6s;
+        }
+        .unlock-btn:hover::before { left:100%; }
+        .unlock-btn:hover { transform:scale(1.03); box-shadow:0 12px 36px rgba(79,70,229,0.5); }
+        .unlock-btn:disabled { background:linear-gradient(135deg,#059669,#34d399); color:#fff; box-shadow:0 6px 22px rgba(5,150,105,0.35); }
+        .msg-box { padding:14px 18px; border-radius:10px; margin-top:14px; font-size:0.85rem; font-weight:600; display:none; }
+        .msg-box.error { background:rgba(220,38,38,0.07); border:1px solid rgba(220,38,38,0.25); color:var(--red); display:block; animation:shk 0.5s; }
+        .msg-box.success { background:rgba(5,150,105,0.07); border:1px solid rgba(5,150,105,0.25); color:var(--green); display:block; }
+        @keyframes shk { 0%,100%{transform:translateX(0)} 20%{transform:translateX(-10px)} 40%{transform:translateX(10px)} 60%{transform:translateX(-10px)} 80%{transform:translateX(10px)} }
+        .dl-btn {
+            width:100%; padding:18px;
+            background:linear-gradient(135deg,#059669,#34d399);
+            color:#fff; border:none; border-radius:12px;
+            font-family:'Poppins',sans-serif; font-weight:800;
+            font-size:0.78rem; letter-spacing:4px; text-transform:uppercase;
+            cursor:pointer; margin-top:14px; display:none;
+            box-shadow:0 6px 24px rgba(5,150,105,0.35); transition:all 0.3s;
+            animation:popI 0.5s cubic-bezier(0.175,0.885,0.32,1.275);
+        }
+        @keyframes popI { from{transform:scale(0.9);opacity:0} to{transform:scale(1);opacity:1} }
+        .dl-btn:hover { transform:scale(1.03); box-shadow:0 12px 36px rgba(5,150,105,0.45); }
+        .dl-btn::after { content:'⬇'; margin-left:10px; animation:bounce 1s ease-in-out infinite; display:inline-block; }
+        @keyframes bounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-4px)} }
+        .modal-wa { text-align:center; padding-top:22px; border-top:1px solid rgba(0,0,0,0.07); }
+        .modal-wa p { font-size:0.7rem; color:#8a95a8; letter-spacing:2px; margin-bottom:14px; text-transform:uppercase; }
+        .modal-wa-btn {
+            display:inline-flex; align-items:center; gap:12px;
+            background:linear-gradient(135deg,#25d366,#128c7e); color:#fff;
+            font-weight:700; font-size:0.85rem; letter-spacing:2px;
+            padding:15px 38px; border-radius:12px; text-decoration:none; transition:all 0.4s;
+            box-shadow:0 8px 28px rgba(37,211,102,0.3);
+        }
+        .modal-wa-btn:hover { transform:translateY(-2px) scale(1.04); box-shadow:0 14px 36px rgba(37,211,102,0.45); }
+
+        /* ─── ADMIN TRIGGER ─── */
+        .admin-trigger {
+            position:fixed; bottom:28px; left:28px;
+            width:42px; height:42px;
+            background:rgba(10,10,20,0.8); border:1px solid rgba(255,255,255,0.08);
+            border-radius:50%; cursor:pointer; opacity:0.06; transition:all 0.4s;
+            z-index:200; display:flex; align-items:center; justify-content:center;
+            font-size:1rem; color:var(--text-muted);
+        }
+        .admin-trigger:hover { opacity:1; border-color:var(--gold); color:var(--gold); transform:rotate(180deg) scale(1.15); box-shadow:0 0 25px rgba(255,215,0,0.3); }
+
+        /* ─── LOGIN ─── */
+        .login-overlay {
+            position:fixed; inset:0; background:rgba(0,0,0,0.6); backdrop-filter:blur(20px);
+            display:none; justify-content:center; align-items:center; z-index:5000;
+        }
+        .login-overlay.active { display:flex; }
+        .login-box {
+            background:rgba(255,255,255,0.99); border:1px solid rgba(79,70,229,0.2);
+            border-radius:32px; padding:60px; max-width:480px; width:90%;
+            text-align:center; animation:mpop 0.5s cubic-bezier(0.175,0.885,0.32,1.275);
+            box-shadow:0 30px 80px rgba(0,0,0,0.2);
+        }
+        .login-icon {
+            width:80px; height:80px;
+            background:linear-gradient(135deg,var(--gold-light),var(--gold),var(--gold-dark));
+            border-radius:50%; display:flex; align-items:center; justify-content:center;
+            font-size:2rem; margin:0 auto 28px;
+            box-shadow:0 12px 36px rgba(79,70,229,0.35);
+            animation:iconPulse 2s ease-in-out infinite;
+        }
+        @keyframes iconPulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.06)} }
+        .login-box h2 {
+            font-family:'Orbitron',sans-serif; font-size:1.9rem; font-weight:900; letter-spacing:4px;
+            background:linear-gradient(135deg,var(--gold-dark),var(--gold));
+            -webkit-background-clip:text; -webkit-text-fill-color:transparent; margin-bottom:8px;
+        }
+        .login-box p { color:#6b7280; font-size:0.84rem; margin-bottom:30px; }
+        .login-input {
+            width:100%; padding:18px 20px;
+            background:rgba(248,249,252,0.9); border:2px solid rgba(79,70,229,0.2); border-radius:14px;
+            color:#1a1a2e; font-family:'JetBrains Mono',monospace; font-size:1.3rem;
+            text-align:center; letter-spacing:8px; transition:all 0.3s; margin-bottom:14px;
+        }
+        .login-input:focus { outline:none; border-color:var(--gold); box-shadow:0 0 20px rgba(79,70,229,0.15); }
+
+        /* ─── ADMIN PANEL ─── */
+        .admin-panel { display:none; position:fixed; inset:0; background:#f0f2f8; z-index:4000; overflow-y:auto; }
+        .admin-panel.active { display:block; animation:faIn 0.4s; }
+        @keyframes faIn { from{opacity:0} to{opacity:1} }
+        .admin-header {
+            background:rgba(255,255,255,0.98); padding:20px 40px;
+            display:flex; justify-content:space-between; align-items:center;
+            border-bottom:1px solid rgba(79,70,229,0.15); position:sticky; top:0;
+            backdrop-filter:blur(30px); z-index:100;
+            box-shadow:0 4px 20px rgba(0,0,0,0.07);
+        }
+        .admin-brand { display:flex; align-items:center; gap:14px; }
+        .admin-brand h2 {
+            font-family:'Orbitron',sans-serif; font-size:1.4rem; font-weight:900; letter-spacing:3px;
+            background:linear-gradient(135deg,var(--gold-dark),var(--gold));
+            -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+        }
+        .admin-badge-r {
+            background:rgba(220,38,38,0.08); border:1px solid rgba(220,38,38,0.25);
+            color:var(--red); font-size:0.62rem; letter-spacing:2px; padding:5px 12px;
+            border-radius:20px; font-weight:700; text-transform:uppercase;
+        }
+        .admin-nav { display:flex; gap:10px; }
+        .nav-btn {
+            padding:11px 22px; background:rgba(0,0,0,0.03); border:1px solid rgba(0,0,0,0.1);
+            color:#4a5568; border-radius:10px; cursor:pointer;
+            font-family:'Poppins',sans-serif; font-weight:600;
+            font-size:0.75rem; letter-spacing:1.5px; text-transform:uppercase; transition:all 0.3s;
+        }
+        .nav-btn:hover, .nav-btn.active { background:rgba(79,70,229,0.1); border-color:rgba(79,70,229,0.35); color:var(--gold-dark); }
+        .admin-content { max-width:1200px; margin:0 auto; padding:40px; }
+        .settings-card { background:rgba(255,255,255,0.9); border:1px solid rgba(79,70,229,0.12); border-radius:20px; padding:40px; margin-bottom:28px; }
+        .settings-card h3 { font-family:'Orbitron',sans-serif; font-size:1.3rem; font-weight:700; letter-spacing:3px; color:var(--gold-dark); margin-bottom:28px; }
+        .form-row { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-bottom:22px; }
+        .form-group { display:flex; flex-direction:column; }
+        .form-group label { font-size:0.64rem; letter-spacing:2.5px; text-transform:uppercase; color:#8a95a8; margin-bottom:10px; font-weight:600; }
+        .form-group input, .form-group textarea {
+            padding:14px 18px; background:rgba(248,249,252,0.9); border:1px solid rgba(0,0,0,0.1);
+            border-radius:10px; color:#1a1a2e; font-family:'Poppins',sans-serif; font-size:0.93rem; transition:all 0.3s;
+        }
+        .form-group textarea { min-height:120px; resize:vertical; }
+        .form-group input:focus, .form-group textarea:focus { outline:none; border-color:var(--gold); box-shadow:0 0 12px rgba(79,70,229,0.12); }
+        .update-btn, .save-btn {
+            padding:16px 36px;
+            background:linear-gradient(135deg,var(--gold-light),var(--gold),var(--gold-dark));
+            color:#fff; border:none; border-radius:12px;
+            font-family:'Poppins',sans-serif; font-size:0.8rem; font-weight:800;
+            letter-spacing:3px; text-transform:uppercase; cursor:pointer; transition:all 0.3s;
+            box-shadow:0 6px 22px rgba(79,70,229,0.3);
+        }
+        .save-btn { width:100%; padding:18px; font-size:0.85rem; }
+        .update-btn:hover, .save-btn:hover { transform:scale(1.03); box-shadow:0 12px 32px rgba(79,70,229,0.4); }
+        .success-toast { background:rgba(5,150,105,0.07); border:1px solid rgba(5,150,105,0.25); color:var(--green); padding:14px 20px; border-radius:10px; margin-top:16px; display:none; font-size:0.86rem; }
+        .upload-section, .products-list { display:none; }
+        .upload-section.active, .products-list.active { display:block; animation:faIn 0.4s; }
+        .upload-area {
+            border:3px dashed rgba(79,70,229,0.22); border-radius:20px;
+            padding:80px 40px; text-align:center; cursor:pointer; transition:all 0.4s;
+            background:rgba(79,70,229,0.02); margin-bottom:28px;
+        }
+        .upload-area:hover { border-color:var(--gold); background:rgba(79,70,229,0.05); transform:scale(1.01); }
+        .upload-icon { font-size:3rem; margin-bottom:16px; opacity:0.5; animation:uploadFloat 3s ease-in-out infinite; }
+        @keyframes uploadFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-8px)} }
+        .upload-area h3 { color:#4a5568; font-size:0.95rem; font-weight:600; margin-bottom:7px; }
+        .upload-area p { color:#8a95a8; font-size:0.8rem; }
+        .product-form { background:rgba(255,255,255,0.9); border:1px solid rgba(79,70,229,0.12); border-radius:20px; padding:40px; }
+        .form-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:20px; margin-bottom:28px; }
+        .form-group.full { grid-column:1/-1; }
+        .thumbnail-preview {
+            width:100%; height:220px; background:rgba(248,249,252,0.9); border-radius:12px;
+            display:flex; align-items:center; justify-content:center; margin-top:10px;
+            overflow:hidden; border:2px dashed rgba(79,70,229,0.2);
+        }
+        .thumbnail-preview img { width:100%; height:100%; object-fit:cover; }
+        .admin-product-card {
+            background:rgba(255,255,255,0.95); border:1px solid rgba(0,0,0,0.08); border-radius:16px;
+            padding:24px; display:grid; grid-template-columns:120px 1fr 140px 180px 70px;
+            gap:22px; align-items:center; margin-bottom:16px; transition:all 0.3s;
+            position:relative; overflow:hidden;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+        .admin-product-card::before {
+            content:''; position:absolute; top:0; left:0; width:4px; height:100%;
+            background:linear-gradient(to bottom,var(--gold),transparent);
+            opacity:0; transition:opacity 0.3s;
+        }
+        .admin-product-card:hover { border-color:rgba(79,70,229,0.2); transform:translateX(6px); box-shadow:0 4px 20px rgba(0,0,0,0.1); }
+        .admin-product-card:hover::before { opacity:1; }
+        .admin-thumb { width:120px; height:90px; border-radius:10px; object-fit:cover; border:1px solid rgba(79,70,229,0.15); }
+        .admin-product-info h3 { font-size:0.95rem; font-weight:700; margin-bottom:5px; color:#1a1a2e; }
+        .admin-product-info p { font-size:0.78rem; color:#8a95a8; }
+        .price-display { font-family:'Orbitron',sans-serif; font-size:1.6rem; font-weight:700; color:var(--gold-dark); letter-spacing:2px; }
+        .password-display {
+            font-family:'JetBrains Mono',monospace; color:var(--green);
+            background:rgba(5,150,105,0.06); border:1px solid rgba(5,150,105,0.2);
+            padding:10px 14px; border-radius:10px; font-size:0.82rem; text-align:center; letter-spacing:2px;
+        }
+        .btn-icon { width:44px; height:44px; border-radius:10px; border:none; cursor:pointer; font-size:1rem; transition:all 0.3s; display:flex; align-items:center; justify-content:center; }
+        .btn-delete { background:rgba(220,38,38,0.07); border:1px solid rgba(220,38,38,0.2); color:var(--red); }
+        .btn-delete:hover { background:var(--red); color:#fff; transform:scale(1.1) rotate(5deg); }
+
+        /* ─── SCROLL REVEAL ─── */
+        .reveal { opacity:0; transform:translateY(28px); transition:opacity 0.65s ease, transform 0.65s ease; }
+        .reveal.vis { opacity:1; transform:translateY(0); }
+        .d1{transition-delay:0.1s} .d2{transition-delay:0.2s} .d3{transition-delay:0.3s}
+
+        /* ─── RESPONSIVE TABLET (max 900px) ─── */
+        @media (max-width:900px) {
+            .trust-strip { grid-template-columns:repeat(2,1fr); }
+            .testi-grid { grid-template-columns:1fr 1fr; gap:16px; }
+            .how-grid { grid-template-columns:1fr; }
+            .footer-inner { grid-template-columns:1fr; gap:36px; }
+            .footer-bottom { flex-direction:column; text-align:center; }
+            .hero { padding:60px 20px 80px; }
+            .hero-stats { flex-wrap:wrap; }
+            .hs { min-width:140px; padding:20px 24px; }
+            .products-section { padding:0 20px 80px; }
+            .how-section, .testi-section { padding:0 20px; }
+            .trust-strip { padding:0 20px; }
+            .products-grid { grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:20px; }
+        }
+
+        /* ─── RESPONSIVE MOBILE (max 640px) ─── */
+        @media (max-width:640px) {
+            /* Navbar */
+            .navbar { padding:0 16px; height:60px; }
+            .nav-brand { font-size:1rem; letter-spacing:2px; }
+            .nav-status { padding:5px 12px; font-size:0.62rem; letter-spacing:1.5px; }
+
+            /* Hero */
+            .hero { padding:50px 16px 70px; min-height:auto; }
+            .hero-badge { padding:7px 16px; font-size:0.62rem; letter-spacing:2px; margin-bottom:28px; }
+            .hero-title { letter-spacing:2px; line-height:1; }
+            .hero-title-sub { letter-spacing:6px; font-size:clamp(0.75rem,3vw,1rem); }
+            .hero-line { width:260px; margin:24px auto; }
+            .hero-sub { font-size:0.9rem; margin-bottom:36px; padding:0 8px; }
+            .hero-ctas { gap:10px; flex-direction:column; align-items:center; }
+            .btn-gold, .btn-outline { width:100%; max-width:320px; justify-content:center; padding:14px 24px; }
+            .hero-stats { flex-direction:column; gap:1px; margin-top:40px; border-radius:16px; }
+            .hs { padding:18px 24px; }
+            .hs-num { font-size:2rem; }
+
+            /* Products */
+            .products-section { padding:0 16px 60px; }
+            .products-top { flex-direction:column; gap:12px; align-items:flex-start; }
+            .products-grid { grid-template-columns:1fr; gap:16px; }
+            .card-img { height:190px; }
+
+            /* Trust strip */
+            .trust-strip { grid-template-columns:1fr; margin-bottom:50px; padding:0 16px; }
+            .trust-item { padding:22px 18px; }
+
+            /* How it works */
+            .how-section { padding:0 16px; margin-bottom:70px; }
+            .how-step { padding:36px 24px; }
+            .how-num { font-size:3.5rem; }
+
+            /* Testimonials */
+            .testi-section { padding:0 16px; margin-bottom:70px; }
+            .testi-grid { grid-template-columns:1fr; gap:16px; }
+            .testi-card { padding:24px 20px; }
+
+            /* Divider */
+            .divider { margin:50px auto; }
+
+            /* Footer */
+            .footer-inner { padding:40px 16px 30px; gap:28px; }
+            .ft-links-grid { grid-template-columns:1fr 1fr; gap:24px; }
+            .footer-bottom { padding:16px; flex-direction:column; }
+
+            /* Modal */
+            .tool-modal { border-radius:20px; margin:10px; }
+            .modal-hero { height:200px; }
+            .modal-body { padding:20px 18px 28px; }
+            .modal-title { font-size:1.2rem; letter-spacing:1px; }
+            .modal-features { grid-template-columns:1fr; gap:8px; }
+            .modal-price-b { font-size:1.1rem; padding:8px 18px; }
+            .pw-input { font-size:1.2rem; letter-spacing:8px; padding:14px 16px; }
+
+            /* Admin */
+            .admin-product-card { grid-template-columns:1fr; text-align:center; gap:14px; }
+            .admin-thumb { margin:0 auto; }
+            .form-row,.form-grid { grid-template-columns:1fr; }
+            .admin-header { flex-direction:column; gap:12px; padding:14px 16px; }
+            .admin-nav { flex-wrap:wrap; justify-content:center; gap:8px; }
+            .nav-btn { padding:9px 16px; font-size:0.7rem; }
+            .admin-content { padding:20px 16px; }
+            .login-box { padding:36px 20px; }
+            .login-box h2 { font-size:1.5rem; }
+
+            /* WA Float */
+            .wa-float { width:50px; height:50px; font-size:1.2rem; bottom:20px; right:20px; }
+        }
+
+        /* ─── VERY SMALL SCREENS (max 380px) ─── */
+        @media (max-width:380px) {
+            .hero-title { font-size:2rem; letter-spacing:1px; }
+            .hero-badge { font-size:0.58rem; letter-spacing:1.5px; }
+            .modal-body { padding:16px 14px 22px; }
+            .nav-brand { font-size:0.85rem; letter-spacing:1px; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- INDEX 1 BACKGROUNDS -->
+<div class="bg-animation"></div>
+<div id="particles"></div>
+
+<!-- PUBLIC STORE -->
+<div id="publicStore">
+
+    <!-- TICKER -->
+    <div class="ticker-wrap">
+        <div class="ticker-track">
+            <div class="ti"><span>VSA Tools</span><div class="td"></div>Premium Crack Indicators</div>
+            <div class="ti"><span>1000+</span><div class="td"></div>Happy Traders</div>
+            <div class="ti"><span>Instant</span><div class="td"></div>Password Delivery</div>
+            <div class="ti"><span>24/7</span><div class="td"></div>WhatsApp Support</div>
+            <div class="ti"><span>TradingView</span><div class="td"></div>Compatible Tools</div>
+            <div class="ti"><span>JazzCash</span><div class="td"></div>Secure Payment Accepted</div>
+            <div class="ti"><span>VSA Tools</span><div class="td"></div>Premium Crack Indicators</div>
+            <div class="ti"><span>1000+</span><div class="td"></div>Happy Traders</div>
+            <div class="ti"><span>Instant</span><div class="td"></div>Password Delivery</div>
+            <div class="ti"><span>24/7</span><div class="td"></div>WhatsApp Support</div>
+            <div class="ti"><span>TradingView</span><div class="td"></div>Compatible Tools</div>
+            <div class="ti"><span>JazzCash</span><div class="td"></div>Secure Payment Accepted</div>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-brand">VSA ALL TOOLS</div>
+        <div class="nav-status">Store Live</div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-badge"><div class="hero-badge-dot"></div>Pakistan's #1 Trading Tools Store</div>
+        <h1 class="hero-title">VSA ALL TOOLS<span class="hero-title-sub">CRACK</span></h1>
+        <div class="hero-line"></div>
+        <p class="hero-sub">Premium TradingView indicators &amp; smart money tools. Buy, get your password instantly, and trade like a professional.</p>
+        <div class="hero-ctas">
+            <a href="#products" class="btn-gold">Browse Tools ↓</a>
+            <a href="https://wa.me/923499331725" target="_blank" class="btn-outline">📱 WhatsApp Us</a>
+        </div>
+        <div class="hero-stats">
+            <div class="hs"><div class="hs-num" id="totalProducts">0</div><div class="hs-lbl">Tools Available</div></div>
+            <div class="hs"><div class="hs-num">1000+</div><div class="hs-lbl">Happy Traders</div></div>
+            <div class="hs"><div class="hs-num">24/7</div><div class="hs-lbl">Live Support</div></div>
+            <div class="hs"><div class="hs-num">⚡</div><div class="hs-lbl">Instant Delivery</div></div>
+        </div>
+    </section>
+
+    <!-- TRUST STRIP -->
+    <div class="trust-strip reveal">
+        <div class="trust-item"><div class="ti-icon">⚡</div><div class="ti-text"><strong>Instant Delivery</strong><span>Password in minutes</span></div></div>
+        <div class="trust-item"><div class="ti-icon">🔐</div><div class="ti-text"><strong>Secure Access</strong><span>Password protected</span></div></div>
+        <div class="trust-item"><div class="ti-icon">📱</div><div class="ti-text"><strong>24/7 WhatsApp</strong><span>Always here to help</span></div></div>
+        <div class="trust-item"><div class="ti-icon">💎</div><div class="ti-text"><strong>Premium Quality</strong><span>Verified &amp; tested</span></div></div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- PRODUCTS -->
+    <section class="products-section" id="products">
+        <div class="products-top reveal">
+            <div><p class="sec-lbl">Featured Collection</p><h2 class="sec-h">Premium Tools</h2></div>
+            <div class="prod-badge">Total: <span id="prodCountBadge">0</span> tools</div>
+        </div>
+        <div class="products-grid" id="productsGrid"></div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-section">
+        <div class="how-header reveal"><p class="sec-lbl">Simple Process</p><h2 class="sec-h">How It Works</h2></div>
+        <div class="how-grid">
+            <div class="how-step reveal d1">
+                <div class="how-num">01</div>
+                <div class="how-t">Choose Your Tool</div>
+                <p class="how-d">Browse our collection of premium VSA indicators. Click any product to see full details, features, and pricing.</p>
+            </div>
+            <div class="how-step reveal d2">
+                <div class="how-num">02</div>
+                <div class="how-t">Make Payment</div>
+                <p class="how-d">Pay via JazzCash. Account: 0349-9331725 (Muhammad Asif). Send your payment screenshot to admin on WhatsApp.</p>
+            </div>
+            <div class="how-step reveal d3">
+                <div class="how-num">03</div>
+                <div class="how-t">Unlock &amp; Download</div>
+                <p class="how-d">Receive your unique access password on WhatsApp. Enter it on the product page and download instantly.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <!-- TESTIMONIALS -->
+    <section class="testi-section">
+        <div class="testi-header reveal"><p class="sec-lbl">Customer Reviews</p><h2 class="sec-h">What Traders Say</h2></div>
+        <div class="testi-grid">
+            <div class="testi-card reveal d1">
+                <span class="testi-qm">"</span>
+                <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                <p class="testi-text">Kamaal ka tool hai. Volume analysis pehle se 10x better ho gaya. Admin support bhi super fast tha. Sab ko recommend karta hun!</p>
+                <div class="testi-auth"><div class="testi-av">A</div><div><div class="testi-name">Ahmed Raza</div><div class="testi-loc">Karachi, Pakistan</div></div><span class="testi-ver">✓ Verified</span></div>
+            </div>
+            <div class="testi-card reveal d2">
+                <span class="testi-qm">"</span>
+                <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                <p class="testi-text">Password 5 minute mein mila. Tool bilkul legit hai aur TradingView pe perfectly kaam karta hai. Price bhi bohot reasonable.</p>
+                <div class="testi-auth"><div class="testi-av">U</div><div><div class="testi-name">Usman Khan</div><div class="testi-loc">Lahore, Pakistan</div></div><span class="testi-ver">✓ Verified</span></div>
+            </div>
+            <div class="testi-card reveal d3">
+                <span class="testi-qm">"</span>
+                <div class="testi-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                <p class="testi-text">Best VSA tools available in Pakistan. Admin is very helpful. Already bought 3 tools and will buy more. Highly recommend!</p>
+                <div class="testi-auth"><div class="testi-av">Z</div><div><div class="testi-name">Zaid Mehmood</div><div class="testi-loc">Islamabad, Pakistan</div></div><span class="testi-ver">✓ Verified</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAYMENT INFO SECTION -->
+    <section class="payment-info-section reveal">
+        <div class="payment-info-inner">
+            <div class="pi-header">
+                <p class="sec-lbl">Secure Payments</p>
+                <h2 class="sec-h">Payment Details</h2>
+                <p class="pi-sub">Hamari official payment accounts. Sirf in numbers par payment karein.</p>
+            </div>
+            <div class="pi-cards">
+                    <div class="pi-card jazz-card">
+                        <div class="pi-card-top">
+                            <img src="data:image/png;base64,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" alt="JazzCash" class="pi-logo-img">
+                            <div class="pi-badge">Official Account</div>
+                        </div>
+                        <div class="pi-number">0349-9331725</div>
+                        <div class="pi-name">Muhammad Asif</div>
+                        <div class="pi-copy-btn" onclick="copyNumber('0349-9331725', this)">Copy Number</div>
+                    </div>
+                    <div class="pi-card wa-info-card">
+                        <div class="pi-card-top">
+                            <div class="pi-logo">📱</div>
+                            <div class="pi-badge">WhatsApp</div>
+                        </div>
+                        <div class="pi-number">0349-9331725</div>
+                        <div class="pi-name">Payment screenshot bhejein</div>
+                        <a href="https://wa.me/923499331725" target="_blank" class="pi-copy-btn" style="text-decoration:none;display:block;text-align:center;">Chat Now ↗</a>
+                    </div>
+                </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div>
+                <div class="ft-brand">VSA ALL TOOLS</div>
+                <p class="ft-desc">Pakistan's most trusted source for premium TradingView indicators and smart money crack tools. Serving 1000+ traders nationwide.</p>
+                <a href="https://wa.me/923499331725" target="_blank" class="ft-wa">📱 WhatsApp: 0349-9331725</a>
+                <div style="margin-top:10px;font-size:0.78rem;color:#6b7280;">
+                    🎵 <strong style="color:#cc2200;">JazzCash:</strong> <span style="font-family:'JetBrains Mono',monospace;color:#1a1a2e;font-weight:700;">0349-9331725</span> &nbsp;|&nbsp; <strong>Muhammad Asif</strong>
+                </div>
+            </div>
+            <div class="ft-links-grid">
+                <div class="ft-col">
+                    <h4>Store</h4>
+                    <ul>
+                        <li><a href="#products">Browse Tools</a></li>
+                        <li><a href="#products">Featured</a></li>
+                        <li><a href="https://wa.me/923499331725" target="_blank">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="ft-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="https://wa.me/923499331725" target="_blank">WhatsApp Help</a></li>
+                        <li><a href="#">How to Buy</a></li>
+                        <li><a href="#">Payment Info</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="ft-copy">© 2025 <span>VSA All Tools Crack</span> — All rights reserved</p>
+            <div class="ft-sys">System Online — v3.0</div>
+        </div>
+    </footer>
+
+</div><!-- /publicStore -->
+
+<!-- WA FLOAT -->
+<a href="https://wa.me/923499331725" target="_blank" class="wa-float">
+    <div class="wa-ring"></div>
+    <div class="wa-ring2"></div>
+    📱
+</a>
+
+<!-- PRODUCT MODAL -->
+<div class="modal-overlay" id="toolModal">
+    <div class="tool-modal">
+        <div class="modal-hero">
+            <img id="modalImage" src="" alt="Tool">
+            <div class="modal-hero-ov"></div>
+            <button class="modal-close" onclick="closeToolModal()">✕</button>
+            <div class="modal-price-b" id="modalPrice">$0</div>
+        </div>
+        <div class="modal-body">
+            <h2 class="modal-title" id="modalTitle">Tool Name</h2>
+            <p class="modal-desc" id="modalDesc">Description</p>
+            <ul class="modal-features" id="modalFeatures"></ul>
+            <div class="pay-block">
+                <div class="pay-block-t">💳 Payment Methods</div>
+                <div class="pay-methods-grid" style="grid-template-columns:1fr;">
+                    <div class="pay-method-card jazz">
+                        <img src="data:image/png;base64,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" alt="JazzCash" style="width:60px;height:auto;object-fit:contain;flex-shrink:0;">
+                        <div class="pay-method-info">
+                            <strong>JazzCash</strong>
+                            <span class="pay-num">0349-9331725</span>
+                            <span class="pay-holder">Muhammad Asif</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="pay-steps">
+                    <div class="pay-step"><span class="ps-num">1</span><span>Upar diye number par payment karein</span></div>
+                    <div class="pay-step"><span class="ps-num">2</span><span>Screenshot WhatsApp par bhejein</span></div>
+                    <div class="pay-step"><span class="ps-num">3</span><span>Password milega — Unlock karein &amp; download karein</span></div>
+                </div>
+            </div>
+            <div class="pw-box">
+                <span class="pw-lbl">Enter Access Password</span>
+                <input type="password" class="pw-input" id="modalPassword" placeholder="••••••" maxlength="20">
+                <button class="unlock-btn" id="modalUnlockBtn" onclick="unlockFromModal()">Unlock Download</button>
+                <div class="msg-box" id="modalMessage"></div>
+                <button class="dl-btn" id="modalDownloadBtn" onclick="downloadFromModal()">Download Now</button>
+            </div>
+            <div class="modal-wa">
+                <p>Need password? Contact admin</p>
+                <a href="https://wa.me/923499331725" target="_blank" class="modal-wa-btn">📱 0349-9331725</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ADMIN TRIGGER -->
+<div class="admin-trigger" onclick="showAdminLogin()">⚙</div>
+
+<!-- ADMIN LOGIN -->
+<div class="login-overlay" id="adminLoginModal">
+    <div class="login-box">
+        <div class="login-icon">🔐</div>
+        <h2>Admin Access</h2>
+        <p>Enter your secure admin password</p>
+        <input type="password" class="login-input" id="adminPassword" placeholder="••••••">
+        <button class="btn-gold" style="width:100%;justify-content:center;margin-top:2px;" onclick="checkAdminLogin()">Login</button>
+    </div>
+</div>
+
+<!-- ADMIN PANEL -->
+<div class="admin-panel" id="adminPanel">
+    <div class="admin-header">
+        <div class="admin-brand">
+            <h2>⚙ Admin Dashboard</h2>
+            <span class="admin-badge-r">Secure</span>
+        </div>
+        <div class="admin-nav">
+            <button class="nav-btn active" onclick="showAdminSection('upload')">➕ Add Product</button>
+            <button class="nav-btn" onclick="showAdminSection('list')">📦 Products</button>
+            <button class="nav-btn" onclick="showAdminSection('settings')">⚙ Settings</button>
+            <button class="nav-btn" onclick="logoutAdmin()">🚪 Logout</button>
+        </div>
+    </div>
+    <div class="admin-content">
+        <div class="upload-section" id="settingsSection">
+
+            <!-- ═══ STEP 1: GIST ID HARDCODE NOTICE (shows after first save) ═══ -->
+            <div id="hardcodeNotice" style="display:none;margin-bottom:20px;padding:18px 22px;background:#fffbeb;border:2px solid #f59e0b;border-radius:16px;">
+                <strong style="color:#92400e;display:block;margin-bottom:8px;">⚠️ Ek Zaruri Kaam Baaki Hai!</strong>
+                <p style="color:#78350f;font-size:0.83rem;line-height:1.8;margin-bottom:12px;">
+                    Neeche wala <strong>Gist ID</strong> copy karo → <code>index.html</code> mein<br>
+                    <code style="background:rgba(0,0,0,0.08);padding:2px 8px;border-radius:4px;font-size:0.85em;">const GIST_ID_PUBLIC = '';</code><br>
+                    ki jagah ID paste karo → Vercel pe <strong>re-deploy</strong> karo.<br>
+                    Tab tak sirf aapke browser mein products nazar aayenge.
+                </p>
+                <div id="displayGistId" style="font-family:'JetBrains Mono',monospace;font-size:0.85rem;background:#fef3c7;padding:10px 14px;border-radius:8px;border:1px solid #f59e0b;color:#1a1a2e;word-break:break-all;margin-bottom:10px;">Loading…</div>
+                <button onclick="navigator.clipboard.writeText(document.getElementById('displayGistId').textContent).then(()=>{this.textContent='✓ Copied!';setTimeout(()=>this.textContent='📋 Copy Gist ID',2000)})"
+                    style="padding:9px 20px;background:#f59e0b;color:#fff;border:none;border-radius:8px;cursor:pointer;font-weight:700;font-size:0.78rem;letter-spacing:1px;">
+                    📋 Copy Gist ID
+                </button>
+            </div>
+
+            <!-- shows after gist first created -->
+            <div id="gistIdNotice" style="display:none;margin-bottom:20px;"></div>
+
+            <!-- ═══ GITHUB TOKEN SETUP ═══ -->
+            <div class="settings-card" style="border-left:4px solid #4f46e5;background:rgba(79,70,229,0.02);margin-bottom:28px;">
+                <h3 style="color:#3730a3;">☁️ Cloud Storage Setup</h3>
+                <p style="color:#6b7280;font-size:0.84rem;line-height:2;margin-bottom:20px;">
+                    Products permanent cloud mein save karne ke liye <strong>GitHub token</strong> chahiye.<br>
+                    Yeh sirf aapke admin browser mein store hota hai — users ko nahi chahiye.
+                </p>
+
+                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:24px;">
+                    <div style="background:rgba(79,70,229,0.05);border:1px solid rgba(79,70,229,0.15);border-radius:12px;padding:16px;">
+                        <div style="font-family:'Orbitron',sans-serif;font-size:1.6rem;color:rgba(79,70,229,0.2);font-weight:900;">01</div>
+                        <div style="font-weight:700;font-size:0.82rem;color:#1a1a2e;margin:6px 0 4px;">GitHub Login</div>
+                        <div style="font-size:0.76rem;color:#6b7280;line-height:1.6;"><a href="https://github.com" target="_blank" style="color:#4f46e5;font-weight:600;">github.com</a> → Login / Sign Up (free)</div>
+                    </div>
+                    <div style="background:rgba(79,70,229,0.05);border:1px solid rgba(79,70,229,0.15);border-radius:12px;padding:16px;">
+                        <div style="font-family:'Orbitron',sans-serif;font-size:1.6rem;color:rgba(79,70,229,0.2);font-weight:900;">02</div>
+                        <div style="font-weight:700;font-size:0.82rem;color:#1a1a2e;margin:6px 0 4px;">Settings Mein Jaao</div>
+                        <div style="font-size:0.76rem;color:#6b7280;line-height:1.6;">Profile photo → <strong>Settings</strong> → <strong>Developer settings</strong> → <strong>Personal access tokens</strong> → <strong>Tokens (classic)</strong></div>
+                    </div>
+                    <div style="background:rgba(79,70,229,0.05);border:1px solid rgba(79,70,229,0.15);border-radius:12px;padding:16px;">
+                        <div style="font-family:'Orbitron',sans-serif;font-size:1.6rem;color:rgba(79,70,229,0.2);font-weight:900;">03</div>
+                        <div style="font-weight:700;font-size:0.82rem;color:#1a1a2e;margin:6px 0 4px;">Token Banao</div>
+                        <div style="font-size:0.76rem;color:#6b7280;line-height:1.6;"><strong>Generate new token</strong> → Expiration: <strong>No expiration</strong> → Sirf <strong>✅ gist</strong> tick → <strong>Generate</strong></div>
+                    </div>
+                    <div style="background:rgba(79,70,229,0.05);border:1px solid rgba(79,70,229,0.15);border-radius:12px;padding:16px;">
+                        <div style="font-family:'Orbitron',sans-serif;font-size:1.6rem;color:rgba(79,70,229,0.2);font-weight:900;">04</div>
+                        <div style="font-weight:700;font-size:0.82rem;color:#1a1a2e;margin:6px 0 4px;">Paste Karo</div>
+                        <div style="font-size:0.76rem;color:#6b7280;line-height:1.6;">Token <strong>copy karo</strong> (ghp_...) → Neeche paste karo → <strong>Save Token</strong></div>
+                    </div>
+                </div>
+
+                <div style="display:grid;grid-template-columns:1fr auto;gap:12px;align-items:end;margin-bottom:12px;">
+                    <div class="form-group" style="margin:0;">
+                        <label>GitHub Personal Access Token</label>
+                        <input type="password" id="ghTokenInput" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx" style="font-family:monospace;">
+                    </div>
+                    <button class="update-btn" onclick="saveGithubToken()" style="height:52px;padding:0 24px;white-space:nowrap;">💾 Save Token</button>
+                </div>
+                <div id="ghTokenStatus" style="font-size:0.82rem;margin-bottom:20px;min-height:20px;"></div>
+
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;">
+                    <div style="background:rgba(5,150,105,0.05);border:1px solid rgba(5,150,105,0.18);border-radius:10px;padding:14px 16px;">
+                        <div style="font-size:0.6rem;letter-spacing:2px;text-transform:uppercase;color:#8a95a8;margin-bottom:6px;">Token Status</div>
+                        <div id="tokenStatusBadge" style="font-size:0.82rem;font-weight:700;">…</div>
+                    </div>
+                    <div style="background:rgba(79,70,229,0.04);border:1px solid rgba(79,70,229,0.12);border-radius:10px;padding:14px 16px;">
+                        <div style="font-size:0.6rem;letter-spacing:2px;text-transform:uppercase;color:#8a95a8;margin-bottom:6px;">Gist ID</div>
+                        <div id="displayGistId" style="font-family:'JetBrains Mono',monospace;font-size:0.72rem;color:#4f46e5;word-break:break-all;">…</div>
+                    </div>
+                </div>
+                <button onclick="resetGistId()" style="margin-top:10px;padding:7px 16px;background:rgba(220,38,38,0.05);border:1px solid rgba(220,38,38,0.18);color:#dc2626;border-radius:8px;cursor:pointer;font-size:0.7rem;letter-spacing:1.5px;text-transform:uppercase;font-family:'Poppins',sans-serif;font-weight:600;">🔄 Reset Gist ID</button>
+            </div>
+
+            <!-- ═══ PASSWORD CHANGE ═══ -->
+            <div class="settings-card">
+                <h3>Change Admin Password</h3>
+                <div class="form-row">
+                    <div class="form-group"><label>Current Password</label><input type="password" id="currentAdminPass" placeholder="••••••"></div>
+                    <div class="form-group"><label>New Password</label><input type="password" id="newAdminPass" placeholder="••••••"></div>
+                    <div class="form-group"><label>Confirm Password</label><input type="password" id="confirmAdminPass" placeholder="••••••"></div>
+                </div>
+                <button class="update-btn" onclick="updateAdminPassword()">Update Password</button>
+                <div class="success-toast" id="passUpdateSuccess">✅ Password updated!</div>
+            </div>
+
+        </div>
+        <div class="upload-section active" id="uploadSection">
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-icon">📁</div>
+                <h3>Drop file here or click to upload</h3>
+                <p>Supported: Images, ZIP, Documents</p>
+            </div>
+            <div class="product-form">
+                <div class="form-grid">
+                    <div class="form-group"><label>Product Name *</label><input type="text" id="prodName" placeholder="e.g., VSA Volume Pro"></div>
+                    <div class="form-group"><label>Price ($) *</label><input type="number" id="prodPrice" placeholder="49"></div>
+                    <div class="form-group full"><label>Description *</label><textarea id="prodDesc" placeholder="Enter product description..."></textarea></div>
+                    <div class="form-group"><label>Features (comma separated)</label><input type="text" id="prodFeatures" placeholder="Feature 1, Feature 2"></div>
+                    <div class="form-group"><label>Access Password *</label><input type="text" id="prodPassword" placeholder="Customer unlock code"></div>
+                    <div class="form-group"><label>Product File *</label><input type="file" id="prodFile" style="padding:11px;"></div>
+                    <div class="form-group full">
+                        <label>Thumbnail Image *</label>
+                        <input type="file" id="prodThumbnail" accept="image/*" onchange="previewThumbnail(this)">
+                        <div class="thumbnail-preview" id="thumbPreview"><span style="color:var(--text-muted);font-size:0.82rem;">No image selected</span></div>
+                    </div>
+                </div>
+                <button class="save-btn" onclick="saveProduct()">💾 Save Product</button>
+            </div>
+        </div>
+        <div class="products-list" id="listSection">
+            <h2 style="font-family:'Orbitron',sans-serif;font-size:1.7rem;font-weight:700;letter-spacing:3px;color:var(--gold-dark);margin-bottom:26px;">📦 Manage Products</h2>
+            <div id="adminProductsList"></div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // ══════════════════════════════════════════════════════════════════
+    //  VSA ALL TOOLS — STORAGE ENGINE
+    //  ✅ GitHub Gist (public read) + Admin write via token
+    //  HOW IT WORKS:
+    //    - Sabke liye: Gist se directly products load hote hain (no token needed)
+    //    - Admin ke liye: Apna token settings mein daalo — products cloud mein save honge
+    //    - GIST_ID_PUBLIC yahan hardcode karo (ek baar setup ke baad)
+    // ══════════════════════════════════════════════════════════════════
+
+    // ── HARDCODE THESE AFTER FIRST SETUP ──────────────────────────────
+    // Step 1: Admin panel mein token daalo, ek product save karo
+    // Step 2: Settings mein "Gist ID" copy karo
+    // Step 3: Neeche GIST_ID_PUBLIC mein paste karo aur file re-deploy karo
+    const GIST_ID_PUBLIC = '';   // ← YAHAN APNA GIST ID PASTE KARO (e.g. 'a1b2c3d4e5f6...')
+    // ──────────────────────────────────────────────────────────────────
+
+    const GIST_FILENAME = 'vsa-products.json';
+    const GH_API        = 'https://api.github.com';
+    const CFG_KEYS      = { token: 'vsa_gh_token', gistId: 'vsa_gist_id_v2' };
+
+    function getCfg(k)    { return localStorage.getItem(k) || ''; }
+    function setCfg(k, v) { localStorage.setItem(k, v); }
+
+    // Effective gist ID: hardcoded > localStorage
+    function getGistId() {
+        return GIST_ID_PUBLIC || getCfg(CFG_KEYS.gistId) || '';
+    }
+
+    function ghHeaders(withAuth) {
+        const token = getCfg(CFG_KEYS.token);
+        const h = { 'Content-Type': 'application/json', 'Accept': 'application/vnd.github+json' };
+        if (withAuth && token) h['Authorization'] = 'Bearer ' + token;
+        return h;
+    }
+
+    // ── DEFAULT PRODUCTS ──
+    const HARDCODED = [
+        { id:'h1', name:'VSA Volume Pro Indicator', price:29,
+          description:'Professional VSA Volume indicator for TradingView. Advanced volume spread analysis with real-time alerts and smart money tracking.',
+          features:['Real-time Volume Analysis','Smart Money Detection','TradingView Compatible','Lifetime Updates'],
+          password:'vsa123', thumbnail:'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&h=300&fit=crop',
+          file:'', downloads:0, date:'2024-01-01' },
+        { id:'h2', name:'Smart Money Concepts Pro', price:49,
+          description:'Complete Smart Money Concepts toolkit with Order Blocks, Fair Value Gaps, and Liquidity zones for professional traders.',
+          features:['Order Block Detection','Fair Value Gaps','Liquidity Zones','Multi-timeframe'],
+          password:'smc456', thumbnail:'https://images.unsplash.com/photo-1642790551116-18e150f248e3?w=600&h=300&fit=crop',
+          file:'', downloads:0, date:'2024-01-01' }
+    ];
+
+    let cloudProducts = [];
+    let products      = [...HARDCODED];
+    let ADMIN_PASS    = localStorage.getItem('vsaAdminPass') || 'admin123';
+    let tempThumbnail = null, tempFile = null, currentModalProduct = null;
+
+    // ── COPY NUMBER ──
+    function copyNumber(num, btn) {
+        navigator.clipboard.writeText(num).then(() => {
+            const orig = btn.textContent;
+            btn.textContent = '✓ Copied!';
+            setTimeout(() => { btn.textContent = orig; }, 2000);
+        });
+    }
+
+    // ── PARTICLES ──
+    (function(){
+        const c = document.getElementById('particles');
+        for (let i = 0; i < 50; i++) {
+            const p = document.createElement('div'); p.className = 'pt';
+            p.style.left = Math.random()*100 + '%';
+            p.style.animationDelay = Math.random()*15 + 's';
+            p.style.animationDuration = (10 + Math.random()*10) + 's';
+            const s = (2 + Math.random()*2) + 'px'; p.style.width = p.style.height = s;
+            c.appendChild(p);
+        }
+    })();
+
+    // ══════════════════════════════════════════════════════════════════
+    //  GIST API
+    // ══════════════════════════════════════════════════════════════════
+
+    // PUBLIC LOAD — koi bhi user dekh sakta hai, token ki zarurat nahi
+    async function gistLoad() {
+        const gistId = getGistId();
+        if (!gistId) return [];
+        try {
+            // Public gist: no auth header needed — works for ALL users
+            const res = await fetch(`${GH_API}/gists/${gistId}`, {
+                headers: { 'Accept': 'application/vnd.github+json' },
+                cache: 'no-store'
+            });
+            if (!res.ok) throw new Error('HTTP ' + res.status);
+            const data = await res.json();
+            const raw  = data.files?.[GIST_FILENAME]?.content || '[]';
+            const parsed = JSON.parse(raw);
+            // Cache locally so reload is instant
+            localStorage.setItem('vsa_cache', JSON.stringify(parsed));
+            return parsed;
+        } catch (e) {
+            console.warn('Gist load failed:', e.message);
+            // Serve from local cache if network fails
+            try { return JSON.parse(localStorage.getItem('vsa_cache') || '[]'); } catch(_) { return []; }
+        }
+    }
+
+    // ADMIN SAVE — token required (only admin browser needs this)
+    async function gistSave(list) {
+        const token  = getCfg(CFG_KEYS.token);
+        const payload = JSON.stringify(list, null, 2);
+
+        if (!token) {
+            showToast('❌ Token nahi mila! Settings mein GitHub token daalo.', 'error');
+            return false;
+        }
+
+        try {
+            let gistId = getGistId();
+            let res;
+
+            if (gistId) {
+                // Update existing gist
+                res = await fetch(`${GH_API}/gists/${gistId}`, {
+                    method : 'PATCH',
+                    headers: ghHeaders(true),
+                    body   : JSON.stringify({ files: { [GIST_FILENAME]: { content: payload } } })
+                });
+            } else {
+                // Create new gist (first time)
+                res = await fetch(`${GH_API}/gists`, {
+                    method : 'POST',
+                    headers: ghHeaders(true),
+                    body   : JSON.stringify({
+                        description: 'VSA All Tools Products',
+                        public: true,
+                        files: { [GIST_FILENAME]: { content: payload } }
+                    })
+                });
+                if (res.ok) {
+                    const d = await res.json();
+                    setCfg(CFG_KEYS.gistId, d.id);
+                    // Update display
+                    updateSettingsDisplay();
+                    // Show big notice to hardcode the ID
+                    showGistIdNotice(d.id);
+                }
+            }
+
+            if (!res.ok) {
+                const err = await res.json().catch(() => ({}));
+                throw new Error(err.message || 'HTTP ' + res.status);
+            }
+
+            localStorage.setItem('vsa_cache', payload);
+            return true;
+
+        } catch(e) {
+            showToast('❌ Save failed: ' + e.message, 'error');
+            console.error('gistSave error:', e);
+            return false;
+        }
+    }
+
+    // Show a prominent notice with the new Gist ID
+    function showGistIdNotice(id) {
+        const box = document.getElementById('gistIdNotice');
+        if (!box) return;
+        box.style.display = 'block';
+        box.innerHTML = `
+            <strong style="display:block;margin-bottom:8px;color:#92400e;">
+                🎉 Gist Create Ho Gaya! Ab EK KAAM ZARURI HAI:
+            </strong>
+            <p style="margin-bottom:10px;font-size:0.83rem;color:#78350f;line-height:1.7;">
+                Yeh <strong>Gist ID</strong> copy karein aur apni <code>index.html</code> file mein<br>
+                <code style="background:rgba(0,0,0,0.07);padding:2px 6px;border-radius:4px;">const GIST_ID_PUBLIC = '';</code><br>
+                ki jagah paste karein, phir Vercel pe re-deploy karein.
+            </p>
+            <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+                <code style="font-size:1rem;font-weight:700;color:#1a1a2e;background:#fef3c7;padding:10px 16px;border-radius:8px;border:1px solid #f59e0b;flex:1;word-break:break-all;">${id}</code>
+                <button onclick="navigator.clipboard.writeText('${id}').then(()=>{this.textContent='✓ Copied!';setTimeout(()=>this.textContent='📋 Copy',2000)})"
+                    style="padding:10px 18px;background:#f59e0b;color:#fff;border:none;border-radius:8px;cursor:pointer;font-weight:700;font-size:0.8rem;white-space:nowrap;">
+                    📋 Copy
+                </button>
+            </div>`;
+    }
+
+    // ── SPINNER ──
+    function showSpinner(msg) {
+        let ov = document.getElementById('vsaSpinner');
+        if (!ov) {
+            ov = document.createElement('div');
+            ov.id = 'vsaSpinner';
+            ov.style.cssText = 'position:fixed;inset:0;background:rgba(255,255,255,0.9);backdrop-filter:blur(8px);z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;font-family:Poppins,sans-serif;';
+            ov.innerHTML = '<div style="width:44px;height:44px;border:3px solid rgba(79,70,229,0.2);border-top-color:#4f46e5;border-radius:50%;animation:vsaSpin .8s linear infinite;"></div>'
+                         + '<div id="vsaSpinMsg" style="font-size:.82rem;letter-spacing:2px;text-transform:uppercase;color:#4a5568;font-weight:600;"></div>';
+            const st = document.createElement('style');
+            st.textContent = '@keyframes vsaSpin{to{transform:rotate(360deg)}}';
+            document.head.appendChild(st);
+            document.body.appendChild(ov);
+        }
+        document.getElementById('vsaSpinMsg').textContent = msg;
+        ov.style.display = 'flex';
+    }
+    function hideSpinner() {
+        const ov = document.getElementById('vsaSpinner');
+        if (ov) ov.style.display = 'none';
+    }
+
+    // ── TOAST ──
+    function showToast(msg, type='success') {
+        let t = document.getElementById('vsaToast');
+        if (!t) {
+            t = document.createElement('div');
+            t.id = 'vsaToast';
+            t.style.cssText = 'position:fixed;bottom:90px;right:24px;z-index:9999;padding:14px 22px;border-radius:12px;font-family:Poppins,sans-serif;font-size:.84rem;font-weight:600;max-width:340px;transition:opacity .3s;box-shadow:0 8px 32px rgba(0,0,0,0.15);';
+            document.body.appendChild(t);
+        }
+        t.style.background = type==='error' ? '#fef2f2' : '#f0fdf4';
+        t.style.color      = type==='error' ? '#dc2626'  : '#059669';
+        t.style.border     = type==='error' ? '1px solid #fca5a5' : '1px solid #86efac';
+        t.textContent = msg;
+        t.style.opacity = '1';
+        setTimeout(() => { t.style.opacity = '0'; }, 3500);
+    }
+
+    // ══════════════════════════════════════════════════════════════════
+    //  MERGE & RENDER
+    // ══════════════════════════════════════════════════════════════════
+    function mergeAndRender(saved) {
+        const hardIds = new Set(HARDCODED.map(p => p.id));
+        cloudProducts = saved.filter(p => !hardIds.has(p.id));
+        products      = [...HARDCODED, ...cloudProducts];
+        renderProducts();
+        updateStats();
+        initReveal();
+    }
+
+    // ══════════════════════════════════════════════════════════════════
+    //  INIT
+    // ══════════════════════════════════════════════════════════════════
+    document.addEventListener('DOMContentLoaded', async () => {
+        showSpinner('Loading products…');
+        try {
+            const saved = await gistLoad();
+            mergeAndRender(saved);
+        } finally {
+            hideSpinner();
+        }
+    });
+
+    // ══════════════════════════════════════════════════════════════════
+    //  RENDER
+    // ══════════════════════════════════════════════════════════════════
+    function renderProducts() {
+        const grid = document.getElementById('productsGrid');
+        if (!products.length) {
+            grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:100px 20px;">
+                <div style="font-size:4rem;margin-bottom:22px;opacity:0.15;">🔧</div>
+                <h3 style="font-family:'Orbitron',sans-serif;font-size:2rem;letter-spacing:4px;color:var(--text-muted);margin-bottom:10px;">Coming Soon</h3>
+                <p style="color:var(--text-muted);font-size:.88rem;">Premium tools being added. Check back soon!</p>
+            </div>`;
+            return;
+        }
+        grid.innerHTML = products.map(prod => `
+            <div class="product-card" onclick="openToolModal('${prod.id}')">
+                <div class="card-img-wrap">
+                    <img class="card-img" src="${prod.thumbnail||'https://via.placeholder.com/400x220/1a1a2e/ffd700?text=VSA'}" alt="${prod.name}" loading="lazy">
+                    <div class="card-img-grad"></div>
+                    <div class="card-price ${prod.price>50?'prem':''}">$${prod.price}</div>
+                </div>
+                <div class="card-body">
+                    <span class="card-tag">TradingView Tool</span>
+                    <h3 class="card-title">${prod.name}</h3>
+                    <p class="card-desc">${prod.description.substring(0,108)}…</p>
+                    <ul class="card-feats">${prod.features.slice(0,3).map(f=>`<li>${f}</li>`).join('')}</ul>
+                    <button class="card-cta">View Details &amp; Purchase →</button>
+                </div>
+            </div>`).join('');
+        initReveal();
+    }
+
+    function openToolModal(productId) {
+        const product = products.find(p => p.id === productId);
+        if (!product) return;
+        currentModalProduct = product;
+        document.getElementById('modalImage').src     = product.thumbnail;
+        document.getElementById('modalPrice').textContent  = '$'+product.price;
+        document.getElementById('modalTitle').textContent  = product.name;
+        document.getElementById('modalDesc').textContent   = product.description;
+        document.getElementById('modalFeatures').innerHTML = product.features.map(f=>`<li>${f}</li>`).join('');
+        document.getElementById('modalPassword').value     = '';
+        document.getElementById('modalPassword').disabled  = false;
+        document.getElementById('modalUnlockBtn').textContent = 'Unlock Download';
+        document.getElementById('modalUnlockBtn').disabled    = false;
+        document.getElementById('modalMessage').style.display = 'none';
+        document.getElementById('modalDownloadBtn').style.display = 'none';
+        document.getElementById('toolModal').classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeToolModal() {
+        document.getElementById('toolModal').classList.remove('active');
+        document.body.style.overflow = 'auto';
+        currentModalProduct = null;
+    }
+
+    function unlockFromModal() {
+        if (!currentModalProduct) return;
+        const input = document.getElementById('modalPassword');
+        const btn   = document.getElementById('modalUnlockBtn');
+        const msg   = document.getElementById('modalMessage');
+        const dlBtn = document.getElementById('modalDownloadBtn');
+        if (input.value === currentModalProduct.password) {
+            msg.textContent = '✅ Access Granted! Click download below.';
+            msg.className   = 'msg-box success';
+            input.disabled  = true; input.value = '✓✓✓✓✓✓';
+            btn.textContent = '✓ Unlocked'; btn.disabled = true;
+            dlBtn.style.display = 'block';
+        } else {
+            msg.textContent = '❌ Wrong password! Contact admin on WhatsApp.';
+            msg.className   = 'msg-box error';
+            input.value = ''; input.focus();
+        }
+    }
+
+    function downloadFromModal() {
+        if (!currentModalProduct?.file) { alert('File not available!'); return; }
+        const link = document.createElement('a');
+        link.href = currentModalProduct.file;
+        link.download = currentModalProduct.name + '.zip';
+        document.body.appendChild(link); link.click(); document.body.removeChild(link);
+    }
+
+    function updateStats() {
+        document.getElementById('totalProducts').textContent = products.length;
+        const b = document.getElementById('prodCountBadge');
+        if (b) b.textContent = products.length;
+    }
+
+    // ══════════════════════════════════════════════════════════════════
+    //  ADMIN
+    // ══════════════════════════════════════════════════════════════════
+    function showAdminLogin() {
+        document.getElementById('adminLoginModal').classList.add('active');
+        document.getElementById('adminPassword').value = '';
+        document.getElementById('adminPassword').focus();
+    }
+
+    function checkAdminLogin() {
+        if (document.getElementById('adminPassword').value === ADMIN_PASS) {
+            document.getElementById('adminLoginModal').classList.remove('active');
+            document.getElementById('adminPanel').classList.add('active');
+            document.getElementById('publicStore').style.display = 'none';
+            document.querySelector('.admin-trigger').style.display = 'none';
+            document.querySelector('.wa-float').style.display = 'none';
+            updateSettingsDisplay();
+        } else { alert('Wrong password!'); }
+    }
+
+    function logoutAdmin() {
+        document.getElementById('adminPanel').classList.remove('active');
+        document.getElementById('publicStore').style.display = 'block';
+        document.querySelector('.admin-trigger').style.display = 'flex';
+        document.querySelector('.wa-float').style.display = 'flex';
+    }
+
+    function updateSettingsDisplay() {
+        const gistId = getGistId();
+        const token  = getCfg(CFG_KEYS.token);
+        const el = document.getElementById('displayGistId');
+        if (el) el.textContent = gistId || '— Save first product to auto-create —';
+        const tb = document.getElementById('tokenStatusBadge');
+        if (tb) tb.innerHTML = token
+            ? '✅ Token set hai — ready!'
+            : '<span style="color:#dc2626;">❌ Token nahi — neeche daalo</span>';
+        const tf = document.getElementById('ghTokenInput');
+        if (tf && token) tf.placeholder = '✓ Token saved — change karne ke liye naya daalo';
+        // Show/hide hardcode notice
+        const hc = document.getElementById('hardcodeNotice');
+        if (hc) hc.style.display = (gistId && !GIST_ID_PUBLIC) ? 'block' : 'none';
+        const gn = document.getElementById('gistIdNotice');
+        if (gn && !gistId) gn.style.display = 'none';
+    }
+
+    function showAdminSection(section) {
+        document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+        event.target.classList.add('active');
+        ['uploadSection','listSection','settingsSection'].forEach(id => document.getElementById(id).classList.remove('active'));
+        if (section==='upload')        document.getElementById('uploadSection').classList.add('active');
+        else if (section==='list')   { document.getElementById('listSection').classList.add('active'); renderAdminList(); }
+        else if (section==='settings') {
+            document.getElementById('settingsSection').classList.add('active');
+            updateSettingsDisplay();
+        }
+    }
+
+    function saveGithubToken() {
+        const token  = document.getElementById('ghTokenInput').value.trim();
+        const status = document.getElementById('ghTokenStatus');
+        if (!token) { status.innerHTML='<span style="color:#dc2626;">❌ Token daalo!</span>'; return; }
+        setCfg(CFG_KEYS.token, token);
+        document.getElementById('ghTokenInput').value = '';
+        updateSettingsDisplay();
+        status.innerHTML = '<span style="color:#059669;">✅ Token save ho gaya! Ab product add karo.</span>';
+    }
+
+    function resetGistId() {
+        if (!confirm('Gist ID remove hoga. Next save par naya Gist banega. Sure?')) return;
+        localStorage.removeItem(CFG_KEYS.gistId);
+        updateSettingsDisplay();
+        document.getElementById('ghTokenStatus').innerHTML = '<span style="color:#f59e0b;">⚠️ Gist ID cleared. Next save par naya banega.</span>';
+    }
+
+    function updateAdminPassword() {
+        const cur = document.getElementById('currentAdminPass').value;
+        const nw  = document.getElementById('newAdminPass').value;
+        const cf  = document.getElementById('confirmAdminPass').value;
+        if (cur !== ADMIN_PASS) { alert('❌ Wrong current password!'); return; }
+        if (nw.length < 4)     { alert('❌ Min 4 characters!'); return; }
+        if (nw !== cf)         { alert('❌ Passwords do not match!'); return; }
+        ADMIN_PASS = nw; localStorage.setItem('vsaAdminPass', nw);
+        ['currentAdminPass','newAdminPass','confirmAdminPass'].forEach(id => document.getElementById(id).value='');
+        document.getElementById('passUpdateSuccess').style.display = 'block';
+        setTimeout(() => { document.getElementById('passUpdateSuccess').style.display='none'; }, 3000);
+    }
+
+    function previewThumbnail(input) {
+        if (input.files?.[0]) {
+            const r = new FileReader();
+            r.onload = e => {
+                tempThumbnail = e.target.result;
+                document.getElementById('thumbPreview').innerHTML = `<img src="${e.target.result}">`;
+            };
+            r.readAsDataURL(input.files[0]);
+        }
+    }
+
+    document.getElementById('prodFile').addEventListener('change', function(e) {
+        if (e.target.files[0]) {
+            const r = new FileReader(); r.onload = evt => { tempFile = evt.target.result; };
+            r.readAsDataURL(e.target.files[0]);
+        }
+    });
+    document.getElementById('uploadArea').addEventListener('click', () => document.getElementById('prodFile').click());
+
+    async function saveProduct() {
+        const name     = document.getElementById('prodName').value.trim();
+        const price    = document.getElementById('prodPrice').value;
+        const desc     = document.getElementById('prodDesc').value.trim();
+        const password = document.getElementById('prodPassword').value.trim();
+        const features = document.getElementById('prodFeatures').value.split(',').map(f=>f.trim()).filter(Boolean);
+
+        if (!name||!price||!desc||!password||!tempThumbnail) {
+            alert('Saare fields bharo (thumbnail bhi zaruri hai)!'); return;
+        }
+        if (!getCfg(CFG_KEYS.token)) {
+            alert('⚠️ GitHub token nahi mila!\nAdmin → Settings → token daalo pehle.'); return;
+        }
+
+        const btn = document.querySelector('.save-btn');
+        btn.textContent = '⏳ Saving…'; btn.disabled = true;
+
+        const newProd = {
+            id: 'c'+Date.now(), name, price:parseFloat(price), description:desc,
+            features: features.length ? features : ['Premium Quality','Instant Access','Lifetime Support'],
+            password, thumbnail:tempThumbnail, file:tempFile||'',
+            downloads:0, date:new Date().toLocaleDateString('en-PK')
+        };
+
+        cloudProducts.push(newProd);
+        const ok = await gistSave(cloudProducts);
+
+        btn.textContent = ok ? '✅ Saved to Cloud!' : '⚠️ Save Failed';
+        setTimeout(() => { btn.textContent='💾 Save Product'; btn.disabled=false; }, 3000);
+
+        if (ok) showToast('✅ Product cloud mein save ho gaya!');
+
+        ['prodName','prodPrice','prodDesc','prodFeatures','prodPassword'].forEach(id=>document.getElementById(id).value='');
+        document.getElementById('thumbPreview').innerHTML='<span style="color:var(--text-muted);font-size:.82rem;">No image selected</span>';
+        tempThumbnail=null; tempFile=null;
+        mergeAndRender(cloudProducts);
+        updateSettingsDisplay();
+    }
+
+    function renderAdminList() {
+        const c = document.getElementById('adminProductsList');
+        if (!products.length) { c.innerHTML='<p style="color:var(--text-muted);padding:60px;text-align:center;">No products yet</p>'; return; }
+        c.innerHTML = products.map(prod=>`
+            <div class="admin-product-card">
+                <img src="${prod.thumbnail}" class="admin-thumb">
+                <div class="admin-product-info"><h3>${prod.name}</h3><p>${prod.description.substring(0,80)}…</p></div>
+                <div class="price-display">$${prod.price}</div>
+                <div class="password-display">${prod.password}</div>
+                <div>${HARDCODED.find(h=>h.id===prod.id)
+                    ? '<span style="font-size:.7rem;color:#8a95a8;letter-spacing:1px;padding:8px;">BUILT-IN</span>'
+                    : `<button class="btn-icon btn-delete" onclick="deleteProduct('${prod.id}')">🗑</button>`
+                }</div>
+            </div>`).join('');
+    }
+
+    async function deleteProduct(id) {
+        if (!confirm('Delete permanently?')) return;
+        cloudProducts = cloudProducts.filter(p=>p.id!==id);
+        showSpinner('Deleting…');
+        await gistSave(cloudProducts);
+        hideSpinner();
+        mergeAndRender(cloudProducts);
+        renderAdminList();
+    }
+
+    function initReveal() {
+        const obs = new IntersectionObserver(entries=>{
+            entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('vis'); });
+        }, {threshold:0.1});
+        document.querySelectorAll('.reveal:not(.vis)').forEach(el=>obs.observe(el));
+    }
+
+    document.getElementById('adminPassword').addEventListener('keypress',  e=>{if(e.key==='Enter')checkAdminLogin();});
+    document.getElementById('modalPassword').addEventListener('keypress',   e=>{if(e.key==='Enter')unlockFromModal();});
+    document.getElementById('toolModal').addEventListener('click',          e=>{if(e.target===document.getElementById('toolModal'))closeToolModal();});
+    document.getElementById('adminLoginModal').addEventListener('click',    e=>{if(e.target===document.getElementById('adminLoginModal'))document.getElementById('adminLoginModal').classList.remove('active');});
+</script>
+</body>
+</html>
